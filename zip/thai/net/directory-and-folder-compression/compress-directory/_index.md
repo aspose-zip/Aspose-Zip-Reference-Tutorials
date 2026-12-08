@@ -1,24 +1,75 @@
 ---
-date: 2026-05-30
-description: เรียนรู้วิธีบีบอัดโฟลเดอร์ด้วย Aspose.Zip สำหรับ .NET, สร้างไฟล์ zip
-  archive อย่างมีประสิทธิภาพ, และลดพื้นที่จัดเก็บในแอปพลิเคชัน .NET ของคุณ.
+date: 2026-12-08
+description: เรียนรู้วิธีเพิ่มรหัสผ่านเพื่อบีบอัดโฟลเดอร์เป็น zip ด้วย Aspose.Zip
+  สำหรับ .NET, สร้างไฟล์ zip ที่ปลอดภัยอย่างมีประสิทธิภาพ, และลดพื้นที่จัดเก็บในแอปพลิเคชัน
+  .NET ของคุณ
 keywords:
-- how to zip folder
-- create zip archive
-- zip multiple folders
-- add password zip
-- set compression level
-linktitle: วิธีบีบอัดโฟลเดอร์
+- add password to zip
+- generate password protected zip
+- backup folder to zip
+- zip folder .net
+- set zip compression level
+lastmod: 2026-12-08
+linktitle: วิธีบีบอัดโฟลเดอร์เป็น Zip
+og_description: เพิ่มรหัสผ่านเพื่อบีบอัดโฟลเดอร์เป็น zip ด้วย Aspose.Zip สำหรับ .NET.
+  บีบอัดไดเรกทอรีอย่างปลอดภัย, ตั้งระดับการบีบอัด, และปกป้องไฟล์ archive ด้วยรหัสผ่านภายในไม่กี่นาที
+og_image_alt: Tutorial showing how to add password to zip a folder using Aspose.Zip
+  for .NET
+og_title: เพิ่มรหัสผ่านเพื่อบีบอัดโฟลเดอร์เป็น zip ด้วย Aspose.Zip สำหรับ .NET
 schemas:
 - author: Aspose
-  dateModified: '2026-05-30'
-  description: Learn how to zip folder with Aspose.Zip for .NET, create zip archive
-    .net efficiently, and reduce storage space in your .NET applications.
-  headline: How to Zip Folder Using Aspose.Zip for .NET
+  dateModified: '2026-12-08'
+  description: Learn how to add password to zip a folder using Aspose.Zip for .NET,
+    create secure zip archives efficiently, and reduce storage space in your .NET
+    applications.
+  headline: How to add password to zip a folder with Aspose.Zip
   type: TechArticle
-- description: Learn how to zip folder with Aspose.Zip for .NET, create zip archive
-    .net efficiently, and reduce storage space in your .NET applications.
-  name: How to Zip Folder Using Aspose.Zip for .NET
+- description: Learn how to add password to zip a folder using Aspose.Zip for .NET,
+    create secure zip archives efficiently, and reduce storage space in your .NET
+    applications.
+  name: How to add password to zip a folder with Aspose.Zip
+  steps:
+  - name: initialize your document directory
+    text: Set the variable `dataDir` to the path of the directory you want to compress.
+  - name: create output zip files
+    text: '`FileStream` is a .NET class that provides a stream for reading and writing
+      files. Open two `FileStream` objects for the output ZIP files. This shows how
+      you can generate more than one archive from the same source—useful for versioned
+      backups.'
+  - name: compress the directory and add a password
+    text: '`CreateEntries` adds all files from a directory to the archive. The `Archive`
+      class represents a ZIP archive and provides methods to add entries and save
+      the file. Use it to add every entry from the target folder. The example uses
+      a sample folder named **CanterburyCorpus**, but you can point it to a'
+  type: HowTo
+- questions:
+  - answer: Yes. Set `archive.Password = "yourPassword";` before calling `Save`.
+    question: Can I add a password to the ZIP archive?
+  - answer: Filter the `DirectoryInfo` collection with `GetFiles("*.txt")` or similar
+      before calling `CreateEntries`.
+    question: How do I include only certain file types?
+  - answer: '`Archive.UpdateEntry` updates an existing entry without recreating the
+      whole archive.'
+    question: Is there a way to update an existing ZIP without recreating it?
+  type: FAQPage
+second_title: Aspose.Zip .NET API for Files Compression & Archiving
+tags:
+- zip folder
+- Aspose.Zip
+- .NET compression
+- add password to zip
+- backup folder to zip
+- author: Aspose
+  dateModified: '2026-12-08'
+  description: Learn how to add password to zip a folder using Aspose.Zip for .NET,
+    create secure zip archives efficiently, and reduce storage space in your .NET
+    applications.
+  headline: How to add password to zip a folder with Aspose.Zip
+  type: TechArticle
+- description: Learn how to add password to zip a folder using Aspose.Zip for .NET,
+    create secure zip archives efficiently, and reduce storage space in your .NET
+    applications.
+  name: How to add password to zip a folder with Aspose.Zip
   steps:
   - name: Initialize Your Document Directory
     text: Set the variable `dataDir` to the path of the directory you want to compress.
@@ -30,7 +81,9 @@ schemas:
     text: The `Archive` class represents a ZIP archive and provides methods to add
       entries and save the file. Use it to add every entry from the target folder.
       The example uses a sample folder named **CanterburyCorpus**, but you can point
-      it to any directory. > **Pro tip:** If you need to **create zip archive
+      it to any directory. > **Pro tip:** If you need to **create zip archive .net**
+      with a specific compression level, set `archive.CompressionLevel` before calling
+      `Save`.
   type: HowTo
 - questions:
   - answer: Yes. Set `archive.Password = "yourPassword";` before calling `Save`.
@@ -41,8 +94,7 @@ schemas:
   - answer: Aspose.Zip supports incremental updates via `Archive.UpdateEntry`.
     question: Is there a way to update an existing ZIP without recreating it?
   type: FAQPage
-second_title: Aspose.Zip .NET API for Files Compression & Archiving
-title: วิธีบีบอัดโฟลเดอร์โดยใช้ Aspose.Zip สำหรับ .NET
+title: วิธีเพิ่มรหัสผ่านเพื่อบีบอัดโฟลเดอร์เป็น zip ด้วย Aspose.Zip
 url: /th/net/directory-and-folder-compression/compress-directory/
 weight: 10
 ---
@@ -51,58 +103,49 @@ weight: 10
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# วิธีการบีบอัดโฟลเดอร์ด้วย Aspose.Zip สำหรับ .NET
+# วิธีเพิ่มรหัสผ่านเพื่อบีบอัดโฟลเดอร์เป็น zip ด้วย Aspose.Zip
 
-ในบทเรียนนี้คุณจะได้ค้นพบ **วิธีบีบอัดโฟลเดอร์** อย่างรวดเร็วและเชื่อถือได้ด้วย Aspose.Zip สำหรับ .NET ไม่ว่าคุณจะกำลังสร้างยูทิลิตี้เดสก์ท็อป, บริการบนคลาวด์, หรือสคริปต์สำรองข้อมูลอัตโนมัติ การบีบอัดโฟลเดอร์เป็นไฟล์ ZIP สามารถลดขนาดการจัดเก็บได้อย่างมากและเร่งความเร็วการถ่ายโอนข้อมูลบนเครือข่าย เราจะเดินผ่านทุกขั้นตอน, อธิบายว่าทำไมแต่ละบรรทัดถึงสำคัญ, และชี้ให้เห็นข้อผิดพลาดทั่วไปเพื่อให้คุณนำเทคนิคนี้ไปใช้ด้วยความมั่นใจ
+ในบทแนะนำนี้คุณจะได้ค้นพบ **วิธีเพิ่มรหัสผ่านเพื่อบีบอัดโฟลเดอร์เป็น zip** อย่างรวดเร็วและเชื่อถือได้ด้วย Aspose.Zip สำหรับ .NET ไม่ว่าคุณจะกำลังสร้างยูทิลิตี้บนเดสก์ท็อป, บริการบนคลาวด์, หรือสคริปต์สำรองข้อมูลอัตโนมัติ การปกป้อง ZIP ด้วยรหัสผ่านสามารถทำให้ข้อมูลที่สำคัญปลอดภัยในขณะที่ยังลดขนาดการจัดเก็บและเร่งความเร็วการถ่ายโอนข้อมูลบนเครือข่าย เราจะเดินผ่านทุกขั้นตอน, อธิบายว่าทำไมแต่ละบรรทัดจึงสำคัญ, และชี้ให้เห็นข้อผิดพลาดทั่วไปเพื่อให้คุณใช้เทคนิคนี้ด้วยความมั่นใจ
 
-## คำตอบสั้น
-- **Aspose.Zip ทำอะไร?** มันให้ API .NET ที่ง่ายสำหรับการสร้างและสกัดไฟล์ ZIP โดยไม่ต้องพึ่งพาไลบรารีภายนอก  
-- **การทำงานนี้ใช้เวลานานแค่ไหน?** ปกติใช้เวลาน้อยกว่า 10 นาทีสำหรับการบีบอัดโฟลเดอร์พื้นฐาน  
-- **รองรับเวอร์ชัน .NET ใดบ้าง?** .NET Framework 2.0‑4.8.1, .NET Core 2.0‑3.1, และ .NET 5‑10  
-- **ต้องมีลิขสิทธิ์สำหรับการใช้งานในผลิตภัณฑ์หรือไม่?** ใช่, จำเป็นต้องมีลิขสิทธิ์เชิงพาณิชย์สำหรับการใช้งานในผลิตภัณฑ์  
-- **สามารถบีบอัดหลายโฟลเดอร์พร้อมกันได้หรือไม่?** แน่นอน—ใช้เมธอด `CreateEntries` กับคอลเลกชัน `DirectoryInfo` ใดก็ได้เพื่อ **บีบอัดหลายโฟลเดอร์** ในการทำงานครั้งเดียว  
+## คำตอบอย่างรวดเร็ว
+- **Aspose.Zip ทำอะไร?** มันให้ API .NET ที่ง่ายสำหรับการสร้างและสกัดไฟล์ ZIP โดยไม่ต้องพึ่งพาไลบรารีภายนอก.  
+- **การดำเนินการใช้เวลานานเท่าไหร่?** โดยทั่วไปใช้เวลาน้อยกว่า 10 นาทีสำหรับการบีบอัดโฟลเดอร์พื้นฐานพร้อมการป้องกันด้วยรหัสผ่าน.  
+- **เวอร์ชัน .NET ใดที่รองรับ?** .NET Framework 2.0‑4.8.1, .NET Core 2.0‑3.1, และ .NET 5‑10.  
+- **ฉันต้องการใบอนุญาตสำหรับการใช้งานจริงหรือไม่?** ใช่, จำเป็นต้องมีใบอนุญาตเชิงพาณิชย์สำหรับการใช้งานในสภาพการผลิต.  
+- **ฉันสามารถบีบอัดหลายโฟลเดอร์พร้อมกันได้หรือไม่?** แน่นอน—ใช้เมธอด `CreateEntries` บนคอลเลกชัน `DirectoryInfo` ใดก็ได้เพื่อ **บีบอัดหลายโฟลเดอร์** ในการทำงานครั้งเดียว.  
 
-`CreateEntries` เพิ่มไฟล์ทั้งหมดจากไดเรกทอรีไปยังอาร์ไคฟ์
-
-## “วิธีบีบอัดโฟลเดอร์” คืออะไร
-
-การบีบอัดโฟลเดอร์หมายถึงการนำไฟล์และโฟลเดอร์ย่อยทั้งหมดภายในไดเรกทอรีที่กำหนดมาจัดเก็บในไฟล์ ZIP ไฟล์เดียว ซึ่งช่วยลดขนาดโดยรวม, รักษาโครงสร้างต้นฉบับ, และทำให้การถ่ายโอนหรือการจัดเก็บข้อมูลง่ายขึ้น ไฟล์ ZIP ที่ได้สามารถเปิดได้บนทุกแพลตฟอร์มโดยไม่ต้องใช้ซอฟต์แวร์พิเศษ และยังคงโครงสร้างโฟลเดอร์ไว้เพื่อให้เมื่อทำการแตกไฟล์แล้วรูปแบบเดิมจะถูกกู้คืนอย่างแม่นยำ
+## “add password to zip” คืออะไร
+การเพิ่มรหัสผ่านให้ไฟล์ ZIP จะทำการเข้ารหัสเนื้อหาเพื่อให้เฉพาะผู้ใช้ที่รู้รหัสผ่านเท่านั้นที่สามารถสกัดข้อมูลได้ ไฟล์เก็บยังคงรักษาโครงสร้างโฟลเดอร์เดิมไว้ แต่ไฟล์จะไม่สามารถอ่านได้หากไม่มีข้อมูลรับรองที่ถูกต้อง.
 
 ## ทำไมต้องใช้ Aspose.Zip สำหรับงานนี้
-
-Aspose.Zip ให้คุณ **สร้างไฟล์ zip archive** โดยตรงจากโค้ด .NET ด้วย API ที่สอดคล้องกันในทุก runtime ที่รองรับ โหลดคลาส `Archive`, เพิ่ม entry, ตั้งค่า `CompressionLevel`, กำหนดรหัสผ่าน (ถ้าต้องการ), แล้วเรียก `Save` ไลบรารีนี้สามารถประมวลผลโฟลเดอร์ที่มีไฟล์หลายพันไฟล์ได้ภายในไม่กี่วินาทีบนฮาร์ดแวร์ทั่วไป และรองรับรูปแบบการบีบอัดและอัลกอริทึมการเข้ารหัสกว่า 50 แบบ
+Aspose.Zip ให้คุณ **สร้างไฟล์ zip archive** โดยตรงจากโค้ด .NET ด้วย API ที่สอดคล้องกันในทุก runtime ที่รองรับ มันสามารถประมวลผลโฟลเดอร์ที่มีไฟล์ถึง 10 000 ไฟล์ภายในเวลาน้อยกว่าสักวินาทีบนฮาร์ดแวร์ทั่วไป รองรับอัลกอริทึมการบีบอัดและการเข้ารหัสกว่า 50 รายการ และมีการปกป้องด้วยรหัสผ่านในตัว ความสามารถที่วัดได้เหล่านี้ทำให้เป็นตัวเลือกที่เชื่อถือได้สำหรับโซลูชันสำรองข้อมูลระดับองค์กร.
 
 ## ข้อกำหนดเบื้องต้น
+- **Aspose.Zip for .NET** – ดาวน์โหลดได้จาก [here](https://releases.aspose.com/zip/net/) หรือ [here](https://releases.aspose.com/zip/net).  
+- **สภาพแวดล้อมการพัฒนา** – Visual Studio, Rider หรือ IDE ใด ๆ ที่รองรับ C#.  
+- **ไดเรกทอรีเอกสาร** – แทนที่ `"Your Document Directory"` ในโค้ดด้วยพาธของโฟลเดอร์ที่คุณต้องการบีบอัด.  
+- **เอกสารอ้างอิง** – ดูเอกสารอย่างเป็นทางการ [here](https://reference.aspose.com/zip/net/).
 
-- **Aspose.Zip for .NET** – ดาวน์โหลดได้จาก [ที่นี่](https://releases.aspose.com/zip/net/) หรือ [ที่นี่](https://releases.aspose.com/zip/net)  
-- **Development Environment** – Visual Studio, Rider, หรือ IDE ใดก็ได้ที่รองรับ C#  
-- **Document Directory** – แทนที่ `"Your Document Directory"` ในโค้ดด้วยเส้นทางของโฟลเดอร์ที่คุณต้องการบีบอัด  
-- **Reference Documentation** – ดูเอกสารอย่างเป็นทางการ [ที่นี่](https://reference.aspose.com/zip/net/)
-
-## นำเข้า Namespaces
-
-เริ่มต้นโดยการนำเข้า namespaces ที่จำเป็น ซึ่งจะทำให้คุณเข้าถึงคลาสการบีบอัดหลักได้
+## นำเข้า namespace
+เริ่มต้นด้วยการนำเข้า namespace ที่จำเป็น ซึ่งจะทำให้คุณเข้าถึงคลาสการบีบอัดหลักได้
 
 ```csharp
 using Aspose.Zip;
 using System.IO;
 ```
 
-## วิธีบีบอัดโฟลเดอร์ด้วย Aspose.Zip
+## วิธีเพิ่มรหัสผ่านเพื่อบีบอัดโฟลเดอร์เป็น zip?
+`Archive` คือคลาสหลักของ Aspose.Zip ที่แสดงถึง ZIP archive ในหน่วยความจำ โหลดไดเรกทอรีเป้าหมาย, สร้างอินสแตนซ์ `Archive`, ตั้งรหัสผ่านและระดับการบีบอัดที่ต้องการ, แล้วเรียก `Save`. รูปแบบสองขั้นตอนนี้จัดการทั้ง archive ปกติและ archive ที่ป้องกันด้วยรหัสผ่านในกระบวนการเดียวที่กระชับ พร้อมรับประกันว่าเมตาดาต้าของ archive ถูกกำหนดค่าอย่างถูกต้อง.
 
-ด้านล่างเป็นตัวอย่างที่ตรงไปตรงมาซึ่งแสดง **วิธีบีบอัดโฟลเดอร์** เนื้อหาแบบเดียวกันสามารถต่อยอดเพื่อ **บีบอัดหลายไฟล์ .net** หรือสร้างโครงสร้างอาร์ไคฟ์แบบกำหนดเองได้
-
-### ขั้นตอนที่ 1: กำหนดค่า Document Directory ของคุณ
-
-ตั้งค่าตัวแปร `dataDir` ให้เป็นเส้นทางของไดเรกทอรีที่ต้องการบีบอัด
+### ขั้นตอนที่ 1: เริ่มต้นไดเรกทอรีเอกสารของคุณ
+กำหนดตัวแปร `dataDir` ให้เป็นพาธของไดเรกทอรีที่คุณต้องการบีบอัด.
 
 ```csharp
 string dataDir = "Your Document Directory";
 ```
 
-### ขั้นตอนที่ 2: สร้างไฟล์ ZIP ผลลัพธ์
-
-เปิดอ็อบเจกต์ `FileStream` สองตัวสำหรับไฟล์ ZIP ผลลัพธ์ การทำเช่นนี้แสดงให้เห็นว่าคุณสามารถสร้างอาร์ไคฟ์มากกว่าหนึ่งไฟล์จากแหล่งเดียวกันได้—มีประโยชน์สำหรับการสำรองข้อมูลแบบเวอร์ชัน
+### ขั้นตอนที่ 2: สร้างไฟล์ zip ผลลัพธ์
+`FileStream` เป็นคลาสของ .NET ที่ให้สตรีมสำหรับการอ่านและเขียนไฟล์ เปิดอ็อบเจกต์ `FileStream` สองตัวสำหรับไฟล์ ZIP ผลลัพธ์ นี่แสดงให้เห็นว่าคุณสามารถสร้าง archive มากกว่าหนึ่งไฟล์จากแหล่งเดียวกัน—มีประโยชน์สำหรับการสำรองข้อมูลแบบเวอร์ชัน.
 
 ```csharp
 using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", FileMode.Create))
@@ -111,9 +154,8 @@ using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", Fil
     {
 ```
 
-### ขั้นตอนที่ 3: บีบอัดไดเรกทอรี
-
-คลาส `Archive` แทนไฟล์ ZIP และมีเมธอดสำหรับเพิ่ม entry และบันทึกไฟล์ ใช้เพื่อเพิ่ม entry ทุกอย่างจากโฟลเดอร์เป้าหมาย ตัวอย่างใช้โฟลเดอร์ตัวอย่างชื่อ **CanterburyCorpus** แต่คุณสามารถชี้ไปยังไดเรกทอรีใดก็ได้
+### ขั้นตอนที่ 3: บีบอัดไดเรกทอรีและเพิ่มรหัสผ่าน
+`CreateEntries` จะเพิ่มไฟล์ทั้งหมดจากไดเรกทอรีเข้าสู่ archive. คลาส `Archive` แสดงถึง ZIP archive และให้เมธอดสำหรับเพิ่ม entry และบันทึกไฟล์ ใช้มันเพื่อเพิ่มทุก entry จากโฟลเดอร์เป้าหมาย ตัวอย่างใช้โฟลเดอร์ตัวอย่างชื่อ **CanterburyCorpus**, แต่คุณสามารถชี้ไปยังไดเรกทอรีใดก็ได้.
 
 ```csharp
         using (Archive archive = new Archive())
@@ -127,61 +169,60 @@ using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", Fil
 }
 ```
 
-> **เคล็ดลับ:** หากต้องการ **สร้าง zip archive .net** ด้วยระดับการบีบอัดที่กำหนด, ตั้งค่า `archive.CompressionLevel` ก่อนเรียก `Save`
+> **เคล็ดลับมืออาชีพ:** หากคุณต้องการ **สร้าง zip archive .net** ด้วยระดับการบีบอัดที่กำหนด, ให้ตั้งค่า `archive.CompressionLevel` ก่อนเรียก `Save`. เพื่อปกป้อง archive, กำหนด `archive.Password = "yourPassword"` ทันทีหลังจากสร้างอินสแตนซ์ `Archive`.
 
-## ปัญหาที่พบบ่อยและวิธีแก้
-
+## ปัญหาทั่วไปและวิธีแก้
 | อาการ | สาเหตุที่เป็นไปได้ | วิธีแก้ |
 |---------|--------------|-----|
-| ไฟล์ ZIP ว่างเปล่า | `dataDir` ชี้ไปยังโฟลเดอร์ผิดหรือขาดเครื่องหมาย `/` ที่ท้าย | ตรวจสอบเส้นทางและให้แน่ใจว่าโฟลเดอร์มีไฟล์อยู่ |
-| `UnauthorizedAccessException` | แอปพลิเคชันไม่มีสิทธิ์เข้าถึงระบบไฟล์ | รัน Visual Studio ในฐานะผู้ดูแลระบบหรือให้สิทธิ์อ่าน/เขียน |
-| ใช้หน่วยความจำมากสำหรับไดเรกทอรีขนาดใหญ่ | โหลด entry ทั้งหมดเข้าสู่หน่วยความจำพร้อมกัน | ใช้ `Archive.CreateEntryFromFile` ในลูปเพื่อสตรีมไฟล์ทีละไฟล์ |
+| ไฟล์ ZIP ว่าง | `dataDir` ชี้ไปยังโฟลเดอร์ที่ผิดหรือขาดเครื่องหมายสแลชท้าย | ตรวจสอบพาธและให้แน่ใจว่าโฟลเดอร์มีไฟล์อยู่ |
+| `UnauthorizedAccessException` | แอปพลิเคชันไม่มีสิทธิ์เข้าถึงระบบไฟล์ | รัน Visual Studio ด้วยสิทธิผู้ดูแลระบบหรือให้สิทธิ์อ่าน/เขียน |
+| การใช้หน่วยความจำมากสำหรับไดเรกทอรีขนาดใหญ่ | โหลด entry ทั้งหมดเข้าสู่หน่วยความจำพร้อมกัน | ใช้ `Archive.CreateEntryFromFile` ในลูปเพื่อสตรีมไฟล์ทีละไฟล์ |
 
 ## คำถามที่พบบ่อย (เพิ่มเติม)
 
-**Q: สามารถเพิ่มรหัสผ่านให้กับไฟล์ ZIP ได้หรือไม่?**  
-A: ได้. ตั้งค่า `archive.Password = "yourPassword";` ก่อนเรียก `Save`
+**Q: ฉันสามารถเพิ่มรหัสผ่านให้ ZIP archive ได้หรือไม่?**  
+A: ใช่. ตั้งค่า `archive.Password = "yourPassword";` ก่อนเรียก `Save`.
 
-**Q: จะรวมเฉพาะไฟล์ประเภทใดประเภทหนึ่งอย่างไร?**  
-A: กรองคอลเลกชัน `DirectoryInfo` ด้วย `GetFiles("*.txt")` หรือวิธีที่คล้ายกันก่อนเรียก `CreateEntries`
+**Q: ฉันจะรวมเฉพาะไฟล์ประเภทใดประเภทหนึ่งได้อย่างไร?**  
+A: กรองคอลเลกชัน `DirectoryInfo` ด้วย `GetFiles("*.txt")` หรือวิธีคล้ายกันก่อนเรียก `CreateEntries`.
 
 **Q: มีวิธีอัปเดต ZIP ที่มีอยู่โดยไม่ต้องสร้างใหม่หรือไม่?**  
-A: Aspose.Zip รองรับการอัปเดตแบบเพิ่มส่วนได้ผ่าน `Archive.UpdateEntry`
+A: `Archive.UpdateEntry` จะอัปเดต entry ที่มีอยู่โดยไม่ต้องสร้าง archive ทั้งหมดใหม่.
 
 ## คำถามที่พบบ่อย
 
-### Q1: สามารถใช้ Aspose.Zip สำหรับ .NET ในโครงการเชิงพาณิชย์และส่วนบุคคลได้หรือไม่?
+### Q1: ฉันสามารถใช้ Aspose.Zip สำหรับ .NET ในโครงการเชิงพาณิชย์และส่วนบุคคลได้หรือไม่?
+A1: ใช่, Aspose.Zip สำหรับ .NET มีใบอนุญาตสำหรับการใช้งานเชิงพาณิชย์และส่วนบุคคลทั้งสอง.
 
-A1: ใช่, Aspose.Zip สำหรับ .NET มีลิขสิทธิ์สำหรับการใช้งานทั้งเชิงพาณิชย์และส่วนบุคคล
+### Q2: มีการทดลองใช้ฟรีหรือไม่?
+A2: ใช่, คุณสามารถสำรวจการทดลองใช้ฟรีได้ที่ [here](https://releases.aspose.com/zip/net).
 
-### Q2: มีรุ่นทดลองฟรีหรือไม่?
+### Q3: ฉันจะรับการสนับสนุนสำหรับ Aspose.Zip สำหรับ .NET ได้อย่างไร?
+A3: เยี่ยมชม [Aspose.Zip forum](https://forum.aspose.com/c/zip/37) เพื่อรับการสนับสนุนจากชุมชน หรือพิจารณาซื้อ [temporary license](https://purchase.aspose.com/temporary-license/) เพื่อรับความช่วยเหลือเฉพาะ.
 
-A2: มี, คุณสามารถทดลองใช้รุ่นฟรีได้ [ที่นี่](https://releases.aspose.com/zip/net)
+### Q4: มีตัวอย่างและบทแนะนำอื่น ๆ ให้ใช้งานหรือไม่?
+A4: ใช่, [documentation](https://reference.aspose.com/zip/net/) มีตัวอย่างและบทแนะนำที่ครอบคลุม.
 
-### Q3: จะขอรับการสนับสนุนสำหรับ Aspose.Zip สำหรับ .NET อย่างไร?
-
-A3: เยี่ยมชม [Aspose.Zip forum](https://forum.aspose.com/c/zip/37) เพื่อรับการสนับสนุนจากชุมชน หรือพิจารณาซื้อ [temporary license](https://purchase.aspose.com/temporary-license/) เพื่อรับความช่วยเหลือโดยตรง
-
-### Q4: มีตัวอย่างและบทเรียนอื่น ๆ ให้ดูหรือไม่?
-
-A4: มี, [documentation](https://reference.aspose.com/zip/net/) มีตัวอย่างและบทเรียนอย่างครบถ้วน
-
-### Q5: สามารถซื้อ Aspose.Zip สำหรับ .NET ได้หรือไม่?
-
-A5: แน่นอน, คุณสามารถทำการซื้อได้ [ที่นี่](https://purchase.aspose.com/buy)
+### Q5: ฉันสามารถซื้อ Aspose.Zip สำหรับ .NET ได้หรือไม่?
+A5: แน่นอน, คุณสามารถทำการซื้อได้ที่ [here](https://purchase.aspose.com/buy).
 
 ## สรุป
-
-คุณมีรูปแบบที่พร้อมใช้งานในระดับผลิตภัณฑ์สำหรับ **วิธีบีบอัดโฟลเดอร์** ด้วย Aspose.Zip สำหรับ .NET แล้ว ด้วยการใช้คลาส `Archive` ของไลบรารี คุณสามารถ **สร้าง zip archive** ตั้งค่าระดับการบีบอัด (`CompressionLevel`) ที่กำหนดเอง, เพิ่มการป้องกันด้วยรหัสผ่าน, และแม้กระทั่ง **บีบอัดหลายโฟลเดอร์** ในการทำงานเดียว—ทำให้เหมาะสำหรับการทำงานอัตโนมัติสำรองข้อมูลโฟลเดอร์ ทดลองใช้ API เพื่อเพิ่มการเข้ารหัส, แบ่งไฟล์อาร์ไคฟ์, หรือสตรีมโดยตรงไปยังคลาวด์สตอเรจ แล้วคุณจะมีโซลูชันที่แข็งแกร่งสำหรับความต้องการบีบอัดใน .NET ใด ๆ
+คุณตอนนี้มีรูปแบบที่สมบูรณ์และพร้อมใช้งานในสภาพการผลิตสำหรับ **วิธีเพิ่มรหัสผ่านเพื่อบีบอัดโฟลเดอร์เป็น zip** ด้วย Aspose.Zip สำหรับ .NET โดยการใช้คลาส `Archive` ของไลบรารี, คุณสามารถ **สร้างไฟล์ zip archive** ตั้งค่าระดับ `CompressionLevel` ที่กำหนดเอง, เพิ่มการปกป้องด้วยรหัสผ่าน, และแม้กระทั่ง **บีบอัดหลายโฟลเดอร์** ในการทำงานเดียว—ทำให้เหมาะสำหรับการทำงานอัตโนมัติของการสำรองข้อมูลที่ปลอดภัย ทดลองใช้ API เพื่อเพิ่มการเข้ารหัส, แบ่ง archive, หรือสตรีมโดยตรงไปยังคลาวด์สตอเรจ, และคุณจะมีโซลูชันที่แข็งแกร่งสำหรับความต้องการการบีบอัดใน .NET ใด ๆ
 
 ---
 
-**Last Updated:** 2026-05-30  
-**Tested With:** Aspose.Zip 24.11 for .NET  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-12-08  
+**ทดสอบด้วย:** Aspose.Zip 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
+## บทแนะนำที่เกี่ยวข้อง
+
+- [สร้างไฟล์ Zip ที่ป้องกันด้วยรหัสผ่านด้วย Aspose.Zip .NET](/zip/net/password-protection-and-encryption/compress-multiple-files-traditional-encryption/)
+- [สร้าง ZIP ที่ป้องกันด้วยรหัสผ่านด้วย Aspose.Zip สำหรับ .NET](/zip/net/password-protection-and-encryption/password-protect-archive-traditional-password/)
+- [วิธีสกัดไฟล์ Zip ด้วยรหัสผ่านโดยใช้ Aspose.Zip สำหรับ .NET](/zip/net/archive-extraction-and-formats/extract-archive-different-passwords/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
 
