@@ -1,30 +1,32 @@
 ---
-date: 2026-08-02
-description: كيفية ضغط المجلد في .NET باستخدام Aspose.Zip – تعلّم compress directory
-  إلى zip و extract zip إلى directory مع كود خطوة بخطوة وأفضل الممارسات.
+date: 2026-12-14
+description: كيفية ضغط مجلد في .NET باستخدام Aspose.Zip – تعلم ضغط الدليل إلى ملف
+  zip واستخراج zip إلى الدليل مع كود خطوة بخطوة وأفضل الممارسات.
+images:
+- /net/directory-and-folder-compression/decompress-folder/og-image.png
 keywords:
 - compress directory to zip
 - zip folder programmatically
 - extract zip to directory
 - extract zip archive .net
 - how to zip folder
-lastmod: 2026-08-02
-linktitle: فك ضغط المجلد
-og_description: كيفية ضغط المجلد في .NET باستخدام Aspose.Zip. يوضح هذا الدليل كيفية
-  compress directory إلى zip و extract zip إلى directory بكفاءة.
-og_image_alt: Guide showing how to zip folder and unzip archive with Aspose.Zip in
-  .NET
-og_title: كيفية ضغط المجلد – Compress Directory باستخدام Aspose.Zip لـ .NET
+lastmod: 2026-12-14
+linktitle: فك ضغط مجلد
+og_description: تعلم كيفية ضغط مجلد في .NET باستخدام Aspose.Zip. يوضح هذا الدليل خطوة
+  بخطوة كيفية ضغط دليل إلى ملف zip واستخراجه مرة أخرى إلى مجلد، مع كود أفضل الممارسات
+  ونصائح الأداء.
+og_image_alt: Screenshot of Aspose.Zip .NET code compressing and extracting a folder
+og_title: كيفية ضغط مجلد – الضغط والاستخراج باستخدام Aspose.Zip
 schemas:
 - author: Aspose
-  dateModified: '2026-08-02'
+  dateModified: '2026-12-14'
   description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
     to zip and extract zip to directory with step‑by‑step code and best practices.
-  headline: How to Zip Folder – Compress Directory with Aspose.Zip for .NET
+  headline: How to zip folder – compress and extract with Aspose.Zip
   type: TechArticle
 - description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
     to zip and extract zip to directory with step‑by‑step code and best practices.
-  name: How to Zip Folder – Compress Directory with Aspose.Zip for .NET
+  name: How to zip folder – compress and extract with Aspose.Zip
   steps:
   - name: Zip folder programmatically
     text: 'The `CompressDirectory` class provides a static `Run` method that creates
@@ -61,7 +63,7 @@ tags:
 - Aspose.Zip
 - .NET compression
 - file archiving
-title: كيفية ضغط المجلد – Compress Directory باستخدام Aspose.Zip لـ .NET
+title: كيفية ضغط مجلد – ضغط الدليل باستخدام Aspose.Zip لـ .NET
 url: /ar/net/directory-and-folder-compression/decompress-folder/
 weight: 11
 ---
@@ -70,42 +72,42 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# كيفية ضغط المجلد – ضغط الدليل باستخدام Aspose.Zip لـ .NET
+# كيفية ضغط مجلد – ضغط دليل باستخدام Aspose.Zip لـ .NET
 
-إذا كنت تبحث عن حل واضح لـ **compress directory to zip** في تطبيق .NET، فقد وصلت إلى المكان الصحيح. في هذا الدرس سنستعرض سير العمل بالكامل — أولاً سنقوم بـ **compress directory to zip**، ثم نعرض لك الخطوات الدقيقة لـ **extract zip to directory** (المعروفة أيضًا بـ كيفية فك ضغط المجلد). في النهاية ستحصل على نمط برمجي قابل لإعادة الاستخدام لعمليات ضغط المجلدات يعمل عبر .NET Framework و .NET Core و .NET 5/6+.
+إذا كنت تبحث عن حل واضح، **compress directory to zip**، لتطبيق .NET، فقد وصلت إلى المكان الصحيح. في هذا الدرس سنستعرض سير العمل بالكامل—أولاً سنقوم بـ **compress directory to zip**، ثم سنظهر لك الخطوات الدقيقة لـ **extract zip to directory** (المعروفة أيضًا بكيفية فك ضغط المجلد). في النهاية ستحصل على نمط برمجي قابل لإعادة الاستخدام لعمليات ضغط المجلدات يعمل عبر .NET Framework و .NET Core و .NET 5/6+.
 
 ## إجابات سريعة
 طريقة `Archive.ExtractToDirectory` تستخرج جميع الإدخالات من أرشيف zip إلى مجلد محدد.
 
-- **ماذا يعني “compress directory to zip”؟** يعني تحويل محتويات المجلد إلى ملف .zip واحد.  
-- **كيف يمكنني استخراج zip إلى دليل؟** استخدم طريقة `Archive.ExtractToDirectory` كما هو موضح في الدليل.  
-- **ما إصدارات .NET المدعومة؟** جميع إصدارات .NET Framework الحديثة، .NET Core، وإصدارات .NET 5/6+.  
-- **هل تحتاج إلى ترخيص للاستخدام في الإنتاج؟** نعم، يلزم الحصول على ترخيص تجاري لـ Aspose.Zip للاستخدام غير التجريبي.  
-- **هل يمكنني أتمتة ذلك في خطوط أنابيب CI/CD؟** بالتأكيد — فقط أضف نفس الشيفرة إلى سكريبتات البناء الخاصة بك.
+- **What does “compress directory to zip” mean?** يعني تحويل محتويات مجلد إلى ملف .zip واحد.  
+- **How do I extract zip to directory?** استخدم طريقة `Archive.ExtractToDirectory` كما هو موضح في الدليل.  
+- **Which .NET versions are supported?** جميع إصدارات .NET Framework الحديثة، .NET Core، وإصدارات .NET 5/6+.  
+- **Is a license required for production?** نعم، يلزم وجود ترخيص تجاري لـ Aspose.Zip للاستخدام غير التجريبي.  
+- **Can I automate this in CI/CD pipelines?** بالتأكيد—فقط أضف نفس الشيفرة إلى سكريبتات البناء الخاصة بك.
 
 ## ما هو “how to zip folder”؟
-**How to zip folder** هو العملية التي يتم فيها أخذ كل ملف ومجلد فرعي داخل دليل وتعبئتها في أرشيف .zip مضغوط واحد. يقلل هذا الإجراء من حجم التخزين، يسرّع نقل البيانات عبر الشبكة، ويخلق حزمة قابلة للنقل يمكن نقلها أو التحكم في إصداراتها ككيان واحد.
+**How to zip folder** هي العملية التي يتم فيها أخذ كل ملف ومجلد فرعي داخل دليل وتعبئتها في أرشيف .zip مضغوط واحد. هذه العملية تقلل حجم التخزين، تسرّع نقل الشبكة، وتخلق حزمة محمولة يمكن نقلها أو التحكم في إصداراتها ككيان واحد.
 
 ## لماذا نستخدم Aspose.Zip لـ .NET؟
-توفر Aspose.Zip واجهة برمجة تطبيقات **pure‑managed** لا تحتاج إلى DLLs أصلية، وتدعم **50+** صيغ إدخال وإخراج، ويمكنها التعامل مع الأرشيفات التي يزيد حجمها عن 2 GB دون تحميل الملف بالكامل إلى الذاكرة. كما توفر حماية كلمة مرور مدمجة، ومعالجة أسماء الملفات Unicode، وبثًا يحافظ على استهلاك الذاكرة أقل من 10 MB حتى للأرشيفات متعددة الجيجابايت، مما يجعلها مثالية للسيناريوهات عالية الإنتاجية على الخادم.
+توفر Aspose.Zip واجهة برمجة تطبيقات **pure‑managed** لا تحتاج إلى DLLs أصلية، وتدعم **أكثر من 50** تنسيق إدخال وإخراج، ويمكنها التعامل مع أرشيفات أكبر من 2 GB دون تحميل الملف بالكامل في الذاكرة. كما أنها تقدم حماية كلمة مرور مدمجة، ومعالجة أسماء ملفات Unicode، وتدفق بيانات يبقي استهلاك الذاكرة تحت 10 MB حتى للأرشيفات متعددة الجيجابايت، مما يجعلها مثالية للسيناريوهات عالية الإنتاجية على الخادم.
 
 ## المتطلبات المسبقة
-- مكتبة **Aspose.Zip for .NET** مثبتة (حمّلها [هنا](https://releases.aspose.com/zip/net/)).  
-- مجلد على القرص تريد أرشفته – حدّد مساره في المتغيّر `dataDir`.  
+- مكتبة **Aspose.Zip for .NET** مثبتة (حمّل مكتبة Aspose.Zip .NET من [هنا](https://releases.aspose.com/zip/net/)).  
+- مجلد على القرص تريد أرشفته – عيّن مساره في المتغيّر `dataDir`.  
 - بيئة تطوير .NET (Visual Studio، VS Code، أو أي IDE تفضله).  
 
 ## استيراد مساحات الأسماء
-أولاً، استورد مساحات الأسماء المطلوبة إلى النطاق:
+أولاً، استورد مساحات الأسماء المطلوبة إلى النطاق.
 
 ```csharp
 using Aspose.Zip;
 using System.IO;
 ```
 
-## compress directory to zip – دليل خطوة بخطوة
+## ضغط دليل إلى zip – دليل خطوة بخطوة
 
 ### الخطوة 1: ضغط المجلد برمجيًا
-فئة `CompressDirectory` توفر طريقة ثابتة `Run` التي تنشئ أرشيف zip من مجلد.
+`CompressDirectory` هي فئة مساعدة تنشئ أرشيف zip من مسار مجلد. فئة `CompressDirectory` توفر طريقة ثابتة `Run` التي تنشئ أرشيف zip من مجلد.
 
 سنقوم بإنشاء ملف zip من الدليل الذي تخطط لفك ضغطه لاحقًا. المساعد `CompressDirectory.Run()` يقوم بالعمل الشاق.
 
@@ -114,11 +116,11 @@ string dataDir = "Your Document Directory";
 CompressDirectory.Run();
 ```
 
-> **Pro tip:** عينة `CompressDirectory` تُعبئ كل ملف في `dataDir` إلى `CompressDirectory_out.zip`. يمكنك إعادة تسمية ملف الإخراج ليتوافق مع تسمياتك.
+> **نصيحة احترافية:** عينة `CompressDirectory` تُضمّن كل ملف في `dataDir` إلى `CompressDirectory_out.zip`. لا تتردد في إعادة تسمية ملف الإخراج ليتوافق مع تسمياتك.
 
 ### الخطوة 2: استخراج zip إلى دليل – كيفية فك ضغط المجلد في .NET
 
-#### الخطوة 2.1: فتح ملف Zip
+#### الخطوة 2.1: فتح ملف zip
 افتح الأرشيف المُنشأ باستخدام `FileStream`. هذا يُعدّ الملف للقراءة.
 
 ```csharp
@@ -126,7 +128,7 @@ using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", Fil
 {
 ```
 
-#### الخطوة 2.2: إنشاء كائن Archive
+#### الخطوة 2.2: إنشاء كائن الأرشيف
 أنشئ كائن `Archive`، الذي يمثل حاوية zip.
 
 ```csharp
@@ -134,7 +136,7 @@ using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", Fil
     {
 ```
 
-#### الخطوة 2.3: استخراج أرشيف zip .net
+#### الخطوة 2.3: استخراج أرشيف zip في .NET
 أخيرًا، استخرج المحتويات إلى مجلد جديد. هذه هي خطوة **extract zip to directory**.
 
 ```csharp
@@ -144,14 +146,16 @@ using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", Fil
 ```
 
 ## لماذا هذا مهم
-- **الاتساق:** استخدام نفس المكتبة لكل من الضغط والاستخراج يضمن تنسيقات أرشيف متوافقة.  
-- **الأداء:** تقوم Aspose.Zip ببث البيانات بكفاءة، لذا حتى الأرشيفات متعددة الجيجابايت تُعالج بذاكرة منخفضة.  
-- **الأمان:** الدعم المدمج لحماية كلمة المرور يعني أنه يمكنك تأمين أرشيف zip دون الحاجة إلى شفرة إضافية.
+ضغط واستخراج المجلدات باستخدام نفس المكتبة يضمن بقاء تنسيق الأرشيف متسقًا عبر العمليات. استخدام Aspose.Zip يعني أنك تحصل على واجهة برمجة تطبيقات واحدة ومجربة لكلا الجانبين من سير العمل، مما يبسط الصيانة ويقلل من فرص عدم التوافق.
+
+- **Consistency:** استخدام نفس المكتبة لكل من الضغط والاستخراج يضمن تنسيقات أرشيف متوافقة.  
+- **Performance:** Aspose.Zip يبث البيانات بكفاءة، لذا حتى الأرشيفات متعددة الجيجابايت تُعالج بحد أدنى من استهلاك الذاكرة.  
+- **Security:** الدعم المدمج لحماية كلمة المرور يعني أنه يمكنك تأمين أرشيف zip دون الحاجة إلى كود إضافي.
 
 ## حالات الاستخدام الشائعة
-- **النسخ الاحتياطية الآلية** – ضغط مجلد السجلات كل ليلة وتخزينه في التخزين السحابي.  
-- **حزم النشر** – تجميع أصول الويب الثابتة قبل نشرها إلى الخادم.  
-- **تبادل البيانات** – إرسال مجموعة من الملفات بين الخدمات كأرشيف واحد.
+- **Automated backups** – ضغط مجلد السجلات كل ليلة وتخزينه في التخزين السحابي.  
+- **Deployment packages** – تجميع أصول الويب الثابتة قبل نشرها إلى الخادم.  
+- **Data exchange** – إرسال مجموعة من الملفات بين الخدمات كأرشيف واحد.
 
 ## المشكلات الشائعة والحلول
 | العَرَض | السبب المحتمل | الحل |
@@ -163,27 +167,23 @@ using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", Fil
 ## الأسئلة المتكررة
 
 **س: هل يمكنني استخدام Aspose.Zip لـ .NET مع أي نوع من الملفات؟**  
-ج: نعم، تدعم Aspose.Zip جميع أنواع الملفات — النصية، الثنائية، الصور، PDFs، وأكثر — لأنها تتعامل مع الملفات كتيارات بايت دون قيود على الصيغة.
+ج: نعم، يدعم Aspose.Zip جميع أنواع الملفات—نصية، ثنائية، صور، PDFs، وأكثر—لأنه يتعامل مع الملفات كتيارات بايت دون قيود تنسيق.
 
-**س: هل Aspose.Zip مناسبة للتطبيقات واسعة النطاق؟**  
-ج: بالطبع. تعالج الأرشيفات متعددة الجيجابايت باستخدام أقل من 10 MB من الذاكرة ويمكنها الضغط بسرعات تتجاوز 150 MB/s على معالج خادم عادي.
+**س: هل Aspose.Zip مناسب لتطبيقات واسعة النطاق؟**  
+ج: بالتأكيد. يعالج الأرشيفات متعددة الجيجابايت باستخدام أقل من 10 MB من الذاكرة ويمكنه الضغط بسرعات تتجاوز 150 MB/s على وحدة معالجة خادم عادية.
 
 **س: أين يمكنني العثور على وثائق شاملة لـ Aspose.Zip لـ .NET؟**  
-ج: استكشف الوثائق التفصيلية [هنا](https://reference.aspose.com/zip/net/).
+ج: استكشف وثائق Aspose.Zip .NET التفصيلية [هنا](https://reference.aspose.com/zip/net/).
 
 **س: هل يمكنني تجربة Aspose.Zip قبل الشراء؟**  
-ج: نعم، تجربة مجانية متاحة على [صفحة تحميل Aspose.Zip](https://releases.aspose.com/).
+ج: نعم، تتوفر نسخة تجريبية مجانية على [صفحة تنزيل Aspose.Zip](https://releases.aspose.com/).
 
 **س: كيف يمكنني الحصول على دعم لـ Aspose.Zip لـ .NET؟**  
-ج: قم بزيارة [منتدى Aspose.Zip](https://forum.aspose.com/c/zip/37) للحصول على مساعدة المجتمع والدعم الرسمي.
+ج: زر [منتدى Aspose.Zip](https://forum.aspose.com/c/zip/37) للحصول على مساعدة المجتمع والدعم الرسمي.
 
----
-
-**آخر تحديث:** 2026-08-02  
+**آخر تحديث:** 2026-12-14  
 **تم الاختبار مع:** Aspose.Zip 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## دروس ذات صلة
 
@@ -191,7 +191,9 @@ using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", Fil
 - [ضغط ملفات متعددة c# – ضغط سهل مع Aspose.Zip لـ .NET](/zip/net/file-compression/compress-multiple-files/)
 - [كيفية استخراج zip إلى مجلد باستخدام Aspose.Zip لـ .NET](/zip/net/file-decompression/decompress-compressed-folder-directory/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

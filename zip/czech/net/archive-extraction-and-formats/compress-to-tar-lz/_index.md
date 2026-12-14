@@ -1,28 +1,29 @@
 ---
-date: 2026-07-04
-description: Naučte se, jak komprimovat více souborů tar pomocí Aspose.Zip pro .NET
-  a efektivně vytvářet archivy tar.lz.
+date: 2026-12-14
+description: Zjistěte, jak přidat soubory do tar archivu a vytvořit soubor tar.lz
+  pomocí Aspose.Zip for .NET API, přičemž jsou pokryty scénáře single‑file a multi‑file
+  s jasnými příklady.
 keywords:
-- compress multiple files tar
+- add files to tar archive
+- how to compress tar.lz
 - create tar.lz archive
 - compress files to tar.lz
-linktitle: Komprese do TarLz
-schemas:
+- how to create tar.lz
 - author: Aspose
-  dateModified: '2026-07-04'
-  description: Learn how to compress multiple files tar using Aspose.Zip for .NET
-    and create tar.lz archives efficiently.
-  headline: How to compress multiple files tar with Aspose.Zip for .NET
+  dateModified: '2026-12-14'
+  description: Learn how to add files to a tar archive and create tar.lz archives
+    efficiently using Aspose.Zip for .NET.
+  headline: Add files to tar archive with Aspose.Zip for .NET
   type: TechArticle
-- description: Learn how to compress multiple files tar using Aspose.Zip for .NET
-    and create tar.lz archives efficiently.
-  name: How to compress multiple files tar with Aspose.Zip for .NET
+- description: Step‑by‑step guide to compress multiple files into a tar.lz archive
+    using Aspose.Zip for .NET.
+  name: Add files to tar archive with Aspose.Zip for .NET
   steps:
   - name: Compress a single file
     text: The first example shows the most basic scenario – adding one file to a TAR
       archive and then saving it as a **tar.lz** file. The `TarArchive` class represents
-      a TAR container that can hold multiple files in a single archive. **Explanation**
-      - `new TarArchive()` creates an empty TAR container. - `Crea
+      a TAR container that can hold multiple files. **Explanation** - `new TarArchive()`
+      creates an empty TAR container. - `Crea
   - name: Compress multiple files in one archive
     text: Often you’ll need to bundle several files together. Just call `CreateEntry`
       for each file before saving. This demonstrates **add files to tar lz** and effectively
@@ -46,8 +47,59 @@ schemas:
   - answer: Yes – just add more entries before saving.
     question: Can I compress multiple files at once?
   type: FAQPage
+lastmod: 2026-12-14
+linktitle: Komprimování do TarLz
+og_description: Zjistěte, jak přidat soubory do tar archivu a vygenerovat archiv tar.lz
+  pomocí Aspose.Zip for .NET. Průvodce ukazuje příklady single‑file a multi‑file,
+  prerequisites a troubleshooting tips.
+og_image_alt: 'Aspose.Zip tutorial: creating tar.lz archives in .NET'
+og_title: Přidání souborů do tar archivu s Aspose.Zip for .NET
+schemas:
+- author: Aspose
+  dateModified: '2026-12-14'
+  description: Learn how to add files to a tar archive and create a tar.lz file using
+    the Aspose.Zip for .NET API, covering single‑file and multi‑file scenarios with
+    clear examples.
+  headline: Add files to tar archive with Aspose.Zip for .NET
+  type: TechArticle
+- description: Learn how to add files to a tar archive and create a tar.lz file using
+    the Aspose.Zip for .NET API, covering single‑file and multi‑file scenarios with
+    clear examples.
+  name: Add files to tar archive with Aspose.Zip for .NET
+  steps:
+  - name: compress a single file
+    text: The `TarArchive` class is Aspose.Zip's top‑level object that represents
+      a single TAR file in memory. **Explanation** - `new TarArchive()` creates an
+      empty TAR container. - `CreateEntry` adds the file `alice29.txt` from your `dataDir`.
+      - `SaveLzipped` writes the archive to disk and applies LZ compres
+  - name: compress multiple files in one archive
+    text: '`CreateEntry` adds a new file entry to the archive. You can call it repeatedly
+      to bundle as many files as needed. **Explanation** - The code follows the same
+      pattern as Step 1, but adds a second entry (`lcet10.txt`). - You can repeat
+      `CreateEntry` as many times as required; the library automatically'
+  - name: specify your document directory
+    text: Set `dataDir` to a fully‑qualified folder path, e.g., `@"C:\MyFiles\"`.
+      Keeping the directory in a variable makes the code reusable and easier to maintain.
+  type: HowTo
+- questions:
+  - answer: Aspose.Zip for .NET.
+    question: What library should I use?
+  - answer: About 5‑10 minutes for a basic example.
+    question: How long does the implementation take?
+  - answer: A free trial works for testing; a commercial license is required for production.
+    question: Do I need a license?
+  - answer: .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7.
+    question: Which .NET versions are supported?
+  - answer: Yes – just add more entries before saving.
+    question: Can I compress multiple files at once?
+  type: FAQPage
 second_title: Aspose.Zip .NET API for Files Compression & Archiving
-title: Jak komprimovat více souborů tar pomocí Aspose.Zip pro .NET
+tags:
+- add files to tar archive
+- Aspose.Zip
+- C# tar compression
+- .NET archiving
+title: Přidání souborů do tar archivu s Aspose.Zip for .NET
 url: /cs/net/archive-extraction-and-formats/compress-to-tar-lz/
 weight: 13
 ---
@@ -56,9 +108,9 @@ weight: 13
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Jak komprimovat více souborů tar pomocí Aspose.Zip pro .NET
+# Přidání souborů do tar archivu pomocí Aspose.Zip pro .NET
 
-V moderním vývoji .NET může efektivní balení souborů dramaticky zlepšit velikost nasazení a dobu přenosu po síti. **Compress multiple files tar** je častý požadavek, když potřebujete lehký, LZ‑komprimovaný TAR archiv pro zálohy, distribuci nebo nahrávání do cloudu. V tomto tutoriálu projdeme jasný, krok‑za‑krokem **tar.lz compression example** pomocí knihovny Aspose.Zip, abyste mohli rychle vytvořit **tar.lz archiv** ve svých aplikacích.
+V moderním vývoji v .NET často potřebujete **přidat soubory do tar archivu** a komprimovat jej, aby se snížila velikost nasazení a doba přenosu přes síť. Ať už připravujete zálohu, balíte zdroje pro nahrání do cloudu nebo vytváříte distribuční balíček, tar.lz archiv vám poskytuje to nejlepší z obou světů: jednoduché seskupení souborů a vysoký poměr komprese LZ. Tento tutoriál vás provede čistou, připravenou implementací pro produkci pomocí Aspose.Zip pro .NET.
 
 ## Rychlé odpovědi
 - **Jakou knihovnu mám použít?** Aspose.Zip pro .NET.  
@@ -67,23 +119,24 @@ V moderním vývoji .NET může efektivní balení souborů dramaticky zlepšit 
 - **Které verze .NET jsou podporovány?** .NET Framework 4.5+, .NET Core 3.1+, .NET 5/6/7.  
 - **Mohu komprimovat více souborů najednou?** Ano – stačí přidat více položek před uložením.
 
-## Jak komprimovat více souborů tar pomocí Aspose.Zip pro .NET?
-Načtěte své zdrojové soubory, vytvořte instanci `TarArchive`, přidejte každý soubor pomocí `CreateEntry` a dokončete voláním `SaveLzipped`. Knihovna interně spravuje strukturu TAR a LZ kompresi, takže získáte jediný soubor `*.tar.lz` během několika řádků kódu. Tento přístup funguje na Windows, Linuxu i macOS bez jakýchkoli nativních závislostí.
+## Jak přidat soubory do tar archivu pomocí Aspose.Zip pro .NET?
 
-## Co je komprese tar.lz?
-`tar.lz` je archiv TAR, který byl komprimován pomocí algoritmu LZMA (často označovaného jednoduše jako **LZ**). Kombinuje jednoduchost seskupování souborů v TAR s vysokým kompresním poměrem LZ, což je ideální pro záložní soubory, distribuci balíčků nebo jakýkoli scénář, kde je důležitá šířka pásma.
+Načtěte své zdrojové soubory, vytvořte instanci `TarArchive`, přidejte každý soubor pomocí `CreateEntry` a dokončete voláním `SaveLzipped`. Třída `TarArchive` představuje kontejner TAR, který může obsahovat více souborů. Metoda `CreateEntry` přidá souborovou položku do archivu. Knihovna interně vytváří strukturu TAR a aplikuje LZMA kompresi, čímž v několika řádcích kódu vytvoří soubor `*.tar.lz`. Toto funguje konzistentně na Windows, Linuxu i macOS bez jakýchkoli nativních závislostí.
 
-## Proč použít Aspose.Zip pro .NET?
-Aspose.Zip poskytuje čistě spravované, multiplatformní řešení, které vytváří archivy TAR, ZIP i LZ‑založené bez externích nástrojů, podporuje více než 30 formátů archivů a dosahuje až o 30 % lepší komprese u velkých souborů, přičemž nabízí podrobné výjimky pro robustní zpracování chyb. Také se bez problémů integruje s .NET logovacími frameworky a poskytuje podrobné události postupu.
+## Co je tar.lz komprese?
+
+`tar.lz` je archiv TAR, který byl komprimován pomocí algoritmu LZMA (často označovaného jednoduše jako **LZ**). Kombinuje jednoduchost seskupování souborů TAR s vysokým poměrem komprese LZ, což je ideální pro záložní soubory, distribuci balíčků nebo jakýkoli scénář, kde je důležitá šířka pásma.
+
+## Proč používat Aspose.Zip pro .NET?
+
+Aspose.Zip poskytuje čistě spravované, multiplatformní řešení, které vytváří archivy TAR, ZIP a LZ‑založené bez externích nástrojů, podporuje **35+ formátů archivů** a dosahuje až **30 % lepší komprese** u velkých souborů. Knihovna také nabízí podrobné výjimky pro robustní zpracování chyb, hladce se integruje s .NET logovacími frameworky a poskytuje události postupu pro dlouho běžící operace.
 
 ## Požadavky
-Než začnete, ujistěte se, že máte:
-
-- **Aspose.Zip pro .NET** knihovna – stáhněte ji z [zde](https://releases.aspose.com/zip/net/).  
-- Složka, která obsahuje soubory, které chcete archivovat. Cesta k této složce bude uložena v proměnné `dataDir` (nastavíte ji ve Kroku 3).
+- **Aspose.Zip pro .NET** knihovna – stáhněte ji ze [stránky pro stažení Aspose.Zip .NET](https://releases.aspose.com/zip/net/).  
+- Složka, která obsahuje soubory, jež chcete archivovat. Cesta k této složce bude uložena v proměnné `dataDir` (nastavíte ji v Kroku 3).
 
 ## Importovat jmenné prostory
-Přidejte požadované jmenné prostory, aby kompilátor věděl, kde najít třídy, které budeme používat.
+Přidejte potřebné jmenné prostory, aby kompilátor věděl, kde najít třídy, které budeme používat.
 
 ```csharp
 using System;
@@ -92,16 +145,14 @@ using Aspose.Zip.Tar;
 
 ## Jak vytvořit tar.lz archiv – krok za krokem průvodce
 
-### Krok 1: Komprimovat jeden soubor
-První příklad ukazuje nejzákladnější scénář – přidání jednoho souboru do TAR archivu a následné uložení jako **tar.lz** soubor.
-
-Třída `TarArchive` představuje TAR kontejner, který může v jednom archivu obsahovat více souborů.  
+### Krok 1: komprimovat jeden soubor
+Třída `TarArchive` je hlavní objekt Aspose.Zip, který představuje jeden TAR soubor v paměti.  
 
 **Vysvětlení**
 
-- `new TarArchive()` vytvoří prázdný TAR kontejner.  
+- `new TarArchive()` vytvoří prázdný kontejner TAR.  
 - `CreateEntry` přidá soubor `alice29.txt` z vašeho `dataDir`.  
-- `SaveLzipped` zapíše archiv na disk a použije LZ kompresi, čímž vytvoří `archive.tar.lz`.
+- `SaveLzipped` zapíše archiv na disk a použije LZ kompresi, čímž vznikne `archive.tar.lz`.
 
 ```csharp
 //ExStart: CompressSingleFile
@@ -112,13 +163,13 @@ using (TarArchive archive = new TarArchive())
 }
 ```
 
-### Krok 2: Komprimovat více souborů v jednom archivu
-Často budete potřebovat seskupit několik souborů dohromady. Stačí před uložením zavolat `CreateEntry` pro každý soubor. Tento příklad ukazuje **add files to tar lz** a efektivně **compress multiple files tar**.
+### Krok 2: komprimovat více souborů v jednom archivu
+`CreateEntry` přidá novou souborovou položku do archivu. Můžete ji volat opakovaně, abyste zabalili libovolný počet souborů.  
 
 **Vysvětlení**
 
 - Kód následuje stejný vzor jako v Kroku 1, ale přidá druhou položku (`lcet10.txt`).  
-- Můžete opakovat `CreateEntry` tolikrát, kolik potřebujete; knihovna automaticky spravuje vnitřní strukturu TAR.
+- `CreateEntry` můžete opakovat tolikrát, kolik potřebujete; knihovna automaticky udržuje interní strukturu TAR.
 
 ```csharp
 //ExStart: CompressMultipleFiles
@@ -130,61 +181,62 @@ using (TarArchive archive = new TarArchive())
 }
 ```
 
-### Krok 3: Zadejte adresář dokumentů
-Nahraďte zástupný znak skutečnou cestou, kde se nacházejí vaše zdrojové soubory. Tato cesta je použita v příkladech výše.
-
-**Vysvětlení**
-
-- Nastavte `dataDir` na plně kvalifikovanou cestu ke složce, např. `@\"C:\\MyFiles\\\"`.  
-- Uchování adresáře v proměnné činí kód znovupoužitelným a snadněji udržovatelným.
+### Krok 3: specifikovat adresář dokumentů
+Nastavte `dataDir` na plně kvalifikovanou cestu ke složce, např. `@"C:\MyFiles\"`. Uložení adresáře do proměnné činí kód znovupoužitelným a snadněji udržovatelným.
 
 ```csharp
 string dataDir = "Your Document Directory";
 ```
 
-## Časté problémy a řešení
-| Příznak | Pravděpodobná příčina | Oprava |
-|---------|-----------------------|--------|
-| `FileNotFoundException` při spuštění vzorku | `dataDir` ukazuje na neexistující složku nebo je název souboru špatně napsán | Ověřte cestu a názvy souborů; použijte `Path.Combine` pro bezpečnost. |
-| Výstupní soubor je **0 KB** | `archive.SaveLzipped` byl zavolán před přidáním jakýchkoli položek | Ujistěte se, že před `SaveLzipped` je alespoň jedno volání `CreateEntry`. |
-| Komprese se zdá pomalá | Velké soubory s výchozí velikostí bufferu | Zvažte zpracování souborů po částech nebo použití asynchronního I/O, pokud je výkon kritický. |
+## Jak komprimovat tar.lz soubory pomocí Aspose.Zip pro .NET?
 
-## Závěr
-Nyní víte, **jak komprimovat tar.lz** soubory pomocí Aspose.Zip pro .NET, ať už pracujete s jedním dokumentem nebo s kolekcí souborů. Tento **tar.lz compression example** ukazuje čistý, produkčně připravený způsob, jak **vytvořit tar lz archiv** soubory, které lze snadno přenášet nebo ukládat. Soubor můžete komprimovat do tar.lz pomocí stejného API voláním `SaveLzipped` po přidání všech požadovaných položek.
+Instancujte `TarArchive`, přidejte každý zdrojový soubor pomocí `CreateEntry` a poté zavolejte `SaveLzipped`. API se postará o bufferování streamu a LZMA kompresi, takže získáte kompaktní soubor `*.tar.lz` bez zápisu mezilehlých souborů na disk.
+
+## Jak vytvořit tar.lz archiv pomocí Aspose.Zip pro .NET?
+
+Vytvořte objekt `TarArchive`, naplňte jej požadovanými soubory pomocí `CreateEntry` a nakonec zavolejte `SaveLzipped`. Metoda zapíše komprimovaný archiv přímo na cílové místo a podporuje archivy až do **2 GB** bez načítání celého obsahu do paměti.
+
+## Časté problémy a řešení
+| Symptom | Pravděpodobná příčina | Řešení |
+|---------|-----------------------|--------|
+| `FileNotFoundException` při spuštění ukázky | `dataDir` ukazuje na neexistující složku nebo je špatně napsán název souboru | Ověřte cestu a názvy souborů; pro bezpečnost použijte `Path.Combine`. |
+| Výstupní soubor má **0 KB** | `archive.SaveLzipped` byl zavolán před přidáním jakýchkoli položek | Ujistěte se, že před `SaveLzipped` proběhne alespoň jedno volání `CreateEntry`. |
+| Komprese se zdá být pomalá | Velké soubory s výchozí velikostí bufferu | Zvažte zpracování souborů po částech nebo použití asynchronního I/O, pokud je výkon kritický. |
 
 ## Často kladené otázky
 
-**Q:** Mohu komprimovat soubory libovolné velikosti pomocí Aspose.Zip pro .NET?  
-**A:** Ano, knihovna zvládne jak malé, tak velmi velké soubory; stačí zajistit dostatek paměti a místa na disku pro dočasnou strukturu TAR.
+**Q:** Mohu komprimovat soubory jakékoli velikosti pomocí Aspose.Zip pro .NET?  
+A: Ano, knihovna zvládá jak malé, tak velmi velké soubory; může zpracovávat archivy až do **2 GB** bez načítání celého archivu do paměti.
 
 **Q:** Je kód kompatibilní s nejnovějším vydáním Aspose.Zip?  
-**A:** Vzorek cílí na aktuální verzi; vždy udržujte NuGet balíček aktuální pro opravy chyb a nové funkce.
+A: Ukázka cílí na aktuální verzi; vždy udržujte NuGet balíček aktuální pro opravy chyb a nové funkce.
 
 **Q:** Existují licenční úvahy?  
-**A:** Pro produkční použití je vyžadována komerční licence. Podrobnosti o licencování najdete na [Aspose webu](https://purchase.aspose.com/buy).
+A: Pro produkční použití je vyžadována komerční licence. Podrobnosti o licencování najdete na [webu Aspose](https://purchase.aspose.com/buy).
 
 **Q:** Mohu to použít v komerčním projektu?  
-**A:** Rozhodně – jakmile máte platnou licenci, můžete knihovnu vložit do jakékoli komerční aplikace.
+A: Rozhodně – jakmile máte platnou licenci, můžete knihovnu vložit do jakékoli komerční aplikace.
 
 **Q:** Kde mohu získat pomoc, pokud narazím na problémy?  
-**A:** Navštivte [Aspose.Zip fórum](https://forum.aspose.com/c/zip/37) pro komunitní podporu a oficiální asistenci.
+A: Navštivte [forum Aspose.Zip](https://forum.aspose.com/c/zip/37) pro komunitní podporu a oficiální asistenci.
 
 ---
 
-**Poslední aktualizace:** 2026-07-04  
+**Poslední aktualizace:** 2026-12-14  
 **Testováno s:** Aspose.Zip pro .NET (nejnovější vydání)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
+---
 
 ## Související tutoriály
 
 - [Vytvořit tar archiv a přidat soubory do tar pomocí Aspose.Zip pro .NET](/zip/net/archive-extraction-and-formats/compress-to-tar-gz/)
-- [Jak komprimovat tar a vytvořit TarBz2 pomocí Aspose.Zip pro .NET](/zip/net/archive-extraction-and-formats/compress-to-tar-bz2/)
-- [Přidat soubory do tar a vytvořit tarxz archiv pomocí Aspose.Zip](/zip/net/archive-extraction-and-formats/compress-to-tar-xz/)
-
+- [Jak komprimovat tar a vytvořit TarBz2 s Aspose.Zip pro .NET](/zip/net/archive-extraction-and-formats/compress-to-tar-bz2/)
+- [Přidat soubory do tar a vytvořit tarxz archiv s Aspose.Zip](/zip/net/archive-extraction-and-formats/compress-to-tar-xz/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

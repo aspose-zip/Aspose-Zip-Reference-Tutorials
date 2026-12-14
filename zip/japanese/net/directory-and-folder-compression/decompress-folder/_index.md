@@ -1,29 +1,30 @@
 ---
-date: 2026-08-02
-description: .NET で Aspose.Zip を使用してフォルダーを Zip する方法 – ディレクトリを Zip に圧縮し、Zip をディレクトリに展開する手順コードとベストプラクティスを学びましょう。
+date: 2026-12-14
+description: .NET で Aspose.Zip を使用してフォルダーを Zip する方法 – ディレクトリを Zip ファイルに圧縮し、Zip をディレクトリに展開する手順をステップバイステップのコードとベストプラクティスで学びましょう。
+images:
+- /net/directory-and-folder-compression/decompress-folder/og-image.png
 keywords:
 - compress directory to zip
 - zip folder programmatically
 - extract zip to directory
 - extract zip archive .net
 - how to zip folder
-lastmod: 2026-08-02
+lastmod: 2026-12-14
 linktitle: フォルダーの解凍
-og_description: .NET で Aspose.Zip を使用してフォルダーを Zip する方法。このガイドでは、ディレクトリを Zip に圧縮し、Zip
-  をディレクトリに効率的に展開する方法を示します。
-og_image_alt: Guide showing how to zip folder and unzip archive with Aspose.Zip in
-  .NET
-og_title: フォルダーを Zip する方法 – Aspose.Zip for .NET でディレクトリを圧縮
+og_description: .NET で Aspose.Zip を使用してフォルダーを Zip する方法を学びましょう。このガイドでは、ディレクトリを Zip
+  ファイルに圧縮し、フォルダーに戻す手順をステップバイステップで示し、ベストプラクティスのコードとパフォーマンスのヒントを提供します。
+og_image_alt: Screenshot of Aspose.Zip .NET code compressing and extracting a folder
+og_title: フォルダーを Zip する方法 – Aspose.Zip で圧縮と展開
 schemas:
 - author: Aspose
-  dateModified: '2026-08-02'
+  dateModified: '2026-12-14'
   description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
     to zip and extract zip to directory with step‑by‑step code and best practices.
-  headline: How to Zip Folder – Compress Directory with Aspose.Zip for .NET
+  headline: How to zip folder – compress and extract with Aspose.Zip
   type: TechArticle
 - description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
     to zip and extract zip to directory with step‑by‑step code and best practices.
-  name: How to Zip Folder – Compress Directory with Aspose.Zip for .NET
+  name: How to zip folder – compress and extract with Aspose.Zip
   steps:
   - name: Zip folder programmatically
     text: 'The `CompressDirectory` class provides a static `Run` method that creates
@@ -69,81 +70,82 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# フォルダーを Zip する方法 – Aspose.Zip for .NET でディレクトリを圧縮
+# フォルダーを zip する方法 – Aspose.Zip for .NET でディレクトリを圧縮
 
-.NET アプリケーションで明確な **compress directory to zip** ソリューションをお探しなら、ここが正しい場所です。このチュートリアルでは、ワークフロー全体を順に説明します—まず **compress directory to zip** を行い、次に **extract zip to directory**（別名 フォルダーの解凍）の正確な手順を示します。最後まで読むと、.NET Framework、.NET Core、そして .NET 5/6+ で動作する、再利用可能なプログラムパターンを手に入れられます。
+.NET アプリケーションで明確な **compress directory to zip** ソリューションをお探しなら、ここが正しい場所です。このチュートリアルでは、ワークフロー全体を順に説明します—まず **compress directory to zip** を行い、次に **extract zip to directory**（別名 フォルダーの解凍）の正確な手順を示します。最後まで読むと、.NET Framework、.NET Core、.NET 5/6+ で動作する再利用可能なプログラムパターンが手に入ります。
 
 ## クイック回答
 
-`Archive.ExtractToDirectory` メソッドは、zip アーカイブ内のすべてのエントリを指定されたフォルダーに抽出します。
+`Archive.ExtractToDirectory` メソッドは、zip アーカイブ内のすべてのエントリを指定したフォルダーに抽出します。
 
-- **compress directory to zip とは何ですか？** フォルダーの内容を単一の .zip ファイルに変換することを意味します。  
-- **zip をディレクトリに抽出するには？** ガイドに示されているように `Archive.ExtractToDirectory` メソッドを使用します。  
-- **対応している .NET バージョンは？** 最新の .NET Framework、.NET Core、そして .NET 5/6+ のすべてのバージョンがサポートされています。  
-- **本番環境でライセンスは必要ですか？** はい、商用の Aspose.Zip ライセンスがトライアル以外の使用には必要です。  
-- **CI/CD パイプラインで自動化できますか？** もちろんです。同じコードをビルドスクリプトに追加するだけです。
+- **What does “compress directory to zip” mean?** フォルダーの内容を単一の .zip ファイルに変換することを意味します。  
+- **How do I extract zip to directory?** ガイドに示したように `Archive.ExtractToDirectory` メソッドを使用します。  
+- **Which .NET versions are supported?** すべての最新 .NET Framework、.NET Core、.NET 5/6+ バージョンがサポートされています。  
+- **Is a license required for production?** はい、商用利用には Aspose.Zip の商用ライセンスが必要です。  
+- **Can I automate this in CI/CD pipelines?** もちろんです—同じコードをビルドスクリプトに組み込むだけです。
 
-## 「フォルダーを zip する方法」とは何ですか？
+## 「フォルダーを zip する方法」とは？
 
-**How to zip folder** は、ディレクトリ内のすべてのファイルとサブフォルダーを取り出し、単一の圧縮 .zip アーカイブにまとめるプロセスです。この操作により、ストレージ容量が削減され、ネットワーク転送が高速化され、単一のエンティティとして移動やバージョン管理が可能なポータブルパッケージが作成されます。
+**How to zip folder** は、ディレクトリ内のすべてのファイルとサブフォルダーを単一の圧縮 .zip アーカイブにまとめるプロセスです。この操作により、ストレージ容量が削減され、ネットワーク転送が高速化され、単一のエンティティとして移動やバージョン管理が可能なポータブルパッケージが作成されます。
 
-## なぜ Aspose.Zip for .NET を使用するのか？
+## .NET 用 Aspose.Zip を使用する理由
 
-Aspose.Zip は、ネイティブ DLL を必要とせず、**pure‑managed** API を提供し、**50+** の入力および出力フォーマットをサポートし、ファイル全体をメモリに読み込むことなく 2 GB を超えるアーカイブを処理できます。また、組み込みのパスワード保護、Unicode ファイル名の取り扱い、そしてマルチギガバイトのアーカイブでもメモリ使用量を 10 MB 未満に抑えるストリーミング機能を備えており、高スループットのサーバーサイドシナリオに最適です。
+Aspose.Zip は **pure‑managed** API を提供し、ネイティブ DLL が不要で、**50+** の入力・出力形式をサポートし、2 GB を超えるアーカイブでも全体をメモリに読み込まずに処理できます。また、組み込みのパスワード保護、Unicode ファイル名の取り扱い、ストリーミングによりマルチギガバイトのアーカイブでもメモリ使用量を 10 MB 未満に抑えることができ、高スループットなサーバーサイドシナリオに最適です。
 
 ## 前提条件
 
-- **Aspose.Zip for .NET** ライブラリがインストールされていること（[こちら](https://releases.aspose.com/zip/net/) からダウンロード）。  
-- アーカイブしたいディスク上のフォルダー – そのパスを `dataDir` 変数に設定します。  
+- **Aspose.Zip for .NET** ライブラリがインストールされていること（Aspose.Zip .NET ライブラリは [here](https://releases.aspose.com/zip/net/) からダウンロード）。  
+- アーカイブしたいディスク上のフォルダー – パスは `dataDir` 変数に設定します。  
 - .NET 開発環境（Visual Studio、VS Code、またはお好みの IDE）。
 
 ## 名前空間のインポート
 
-まず、必要な名前空間をスコープに持ち込みます。
+まず、必要な名前空間をスコープに持ち込みます：
 
 ```csharp
 using Aspose.Zip;
 using System.IO;
 ```
 
-## compress directory to zip – ステップバイステップ ガイド
+## ディレクトリを zip に圧縮 – ステップバイステップガイド
 
-### ステップ 1: プログラムでフォルダーを Zip
+### 手順 1: プログラムでフォルダーを zip 圧縮
 
-`CompressDirectory` クラスは、フォルダーから zip アーカイブを作成する静的な `Run` メソッドを提供します。
+`CompressDirectory` はフォルダー パスから zip アーカイブを作成するヘルパークラスです。  
+`CompressDirectory` クラスは、フォルダーから zip アーカイブを作成する静的 `Run` メソッドを提供します。
 
-後で展開する予定のディレクトリから zip ファイルを作成します。`CompressDirectory.Run()` ヘルパーが主要な処理を行います。
+後で展開するディレクトリから zip ファイルを作成します。`CompressDirectory.Run()` ヘルパーが重い処理を担当します。
 
 ```csharp
 string dataDir = "Your Document Directory";
 CompressDirectory.Run();
 ```
 
-> **Pro tip:** `CompressDirectory` サンプルは `dataDir` 内のすべてのファイルを `CompressDirectory_out.zip` にパックします。出力ファイルは命名規則に合わせて自由にリネームしてください。
+> **Pro tip:** `CompressDirectory` サンプルは `dataDir` 内のすべてのファイルを `CompressDirectory_out.zip` にパックします。出力ファイル名は命名規則に合わせて自由に変更してください。
 
-### ステップ 2: extract zip to directory – .NET でフォルダーを解凍する方法
+### 手順 2: zip をディレクトリに抽出 – .NET でフォルダーを解凍する方法
 
-#### ステップ 2.1: Zip ファイルを開く
+#### 手順 2.1: zip ファイルを開く
 
-生成されたアーカイブを `FileStream` で開きます。これによりファイルの読み取り準備が整います。
+生成されたアーカイブを `FileStream` で開きます。これにより読み取りの準備が整います。
 
 ```csharp
 using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", FileMode.Open))
 {
 ```
 
-#### ステップ 2.2: Archive インスタンスを作成
+#### 手順 2.2: アーカイブインスタンスを作成
 
-`Archive` オブジェクトをインスタンス化します。これは zip コンテナを表します。
+zip コンテナを表す `Archive` オブジェクトをインスタンス化します。
 
 ```csharp
     using (var archive = new Archive(zipFile))
     {
 ```
 
-#### ステップ 2.3: extract zip archive .net
+#### 手順 2.3: zip アーカイブを抽出 (.NET)
 
-最後に、内容を新しいフォルダーに抽出します。これが **extract zip to directory** 手順です。
+最後に、内容を新しいフォルダーに抽出します。これが **extract zip to directory** のステップです。
 
 ```csharp
         archive.ExtractToDirectory(dataDir + "DecompressFolder_out");
@@ -151,57 +153,60 @@ using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", Fil
 }
 ```
 
-## なぜこれが重要なのか
+## なぜ重要か
 
-- **Consistency:** 同じライブラリを圧縮と抽出の両方に使用することで、互換性のあるアーカイブ形式が保証されます。  
+同じライブラリで圧縮と抽出を行うことで、操作間でアーカイブ形式の一貫性が保たれます。Aspose.Zip を使用すれば、ワークフローの両側で単一の、十分にテストされた API を利用でき、保守が簡素化され、非互換性のリスクが低減します。
+
+- **Consistency:** 圧縮と抽出の両方に同じライブラリを使用することで、互換性のあるアーカイブ形式が保証されます。  
 - **Performance:** Aspose.Zip はデータを効率的にストリーミングするため、マルチギガバイトのアーカイブでも低メモリオーバーヘッドで処理できます。  
-- **Security:** 組み込みのパスワード保護サポートにより、追加コードなしで zip アーカイブを保護できます。
+- **Security:** 組み込みのパスワード保護機能により、追加コードなしで zip アーカイブを安全に保護できます。
 
 ## 一般的な使用例
 
-- **Automated backups（自動バックアップ）:** ログフォルダーを毎晩 zip に圧縮し、クラウドストレージに保存します。  
-- **Deployment packages（デプロイパッケージ）:** サーバーに公開する前に静的ウェブ資産をバンドルします。  
-- **Data exchange（データ交換）:** 複数のサービス間でファイルのコレクションを単一のアーカイブとして送信します。
+- **Automated backups** – ログフォルダーを毎晩 zip 圧縮し、クラウドストレージに保存。  
+- **Deployment packages** – サーバーへ公開する前に静的 Web アセットをバンドル。  
+- **Data exchange** – 複数のファイルを単一のアーカイブとしてサービス間で送信。
 
 ## 一般的な問題と解決策
 
 | 症状 | 考えられる原因 | 対策 |
 |---------|--------------|-----|
-| `UnauthorizedAccessException` が抽出時に発生 | 対象フォルダーが読み取り専用または使用中 | 宛先パスが書き込み可能でロックされていないことを確認してください |
-| 抽出後に出力フォルダーが空 | ソース zip パスが間違っている | `dataDir + "CompressDirectory_out.zip"` が正しいファイルを指しているか再確認してください |
-| 大きなファイルで OutOfMemoryException が発生 | 非常に大きなアーカイブでデフォルトのバッファサイズを使用している | `ArchiveOptions` を使用してバッファサイズを増やすか、ファイルをチャンクでストリーミングしてください |
+| `UnauthorizedAccessException` when extracting | 対象フォルダーが読み取り専用または使用中 | 宛先パスが書き込み可能でロックされていないことを確認 |
+| Empty output folder after extraction | zip のソースパスが間違っている | `dataDir + "CompressDirectory_out.zip"` が正しいファイルを指しているか再確認 |
+| Large files cause OutOfMemoryException | 非常に大きなアーカイブでデフォルトバッファサイズを使用している | `ArchiveOptions` でバッファサイズを増やすか、ファイルをチャンクでストリーム処理 |
 
 ## よくある質問
 
-**Q: Aspose.Zip for .NET を任意のタイプのファイルで使用できますか？**  
-A: はい、Aspose.Zip はテキスト、バイナリ、画像、PDF などすべてのファイルタイプをサポートします。ファイルをバイトストリームとして扱い、フォーマットの制限がないためです。
+**Q: Aspose.Zip for .NET は任意の種類のファイルで使用できますか？**  
+A: はい、Aspose.Zip はテキスト、バイナリ、画像、PDF などすべてのファイルタイプをサポートします。ファイルは形式制限のないバイトストリームとして扱われます。
 
 **Q: Aspose.Zip は大規模アプリケーションに適していますか？**  
-A: 絶対に適しています。マルチギガバイトのアーカイブを 10 MB 未満の RAM で処理し、典型的なサーバー CPU で 150 MB/s を超える速度で圧縮できます。
+A: 完全に適しています。マルチギガバイトのアーカイブでも 10 MB 未満の RAM で処理し、典型的なサーバー CPU で 150 MB/s を超える圧縮速度を実現します。
 
 **Q: Aspose.Zip for .NET の包括的なドキュメントはどこで見つけられますか？**  
-A: 詳細なドキュメントは [here](https://reference.aspose.com/zip/net/) をご覧ください。
+A: 詳細な Aspose.Zip .NET ドキュメントは [here](https://reference.aspose.com/zip/net/) で確認できます。
 
 **Q: 購入前に Aspose.Zip を試すことはできますか？**  
-A: はい、[Aspose.Zip ダウンロードページ](https://releases.aspose.com/) で無料トライアルが利用可能です。
+A: はい、[Aspose.Zip ダウンロードページ](https://releases.aspose.com/) から無料トライアルが利用可能です。
 
 **Q: Aspose.Zip for .NET のサポートはどこで受けられますか？**  
-A: コミュニティの助けや公式サポートは [Aspose.Zip forum](https://forum.aspose.com/c/zip/37) でご利用ください。
+A: コミュニティの助けや公式サポートは [Aspose.Zip フォーラム](https://forum.aspose.com/c/zip/37) で提供されています。
 
 ---
 
-**最終更新日:** 2026-08-02  
-**テスト環境:** Aspose.Zip 24.11 for .NET  
-**作者:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Last Updated:** 2026-12-14  
+**Tested With:** Aspose.Zip 24.11 for .NET  
+**Author:** Aspose  
 
 ## 関連チュートリアル
 
-- [Aspose.Zip for .NET を使用してフォルダーを Zip に追加する方法 – FileInfo でファイルを圧縮](/zip/net/file-compression/compress-files-fileinfo/)
-- [複数ファイルを zip する C# – Aspose.Zip for .NET で簡単に圧縮](/zip/net/file-compression/compress-multiple-files/)
+- [Aspose.Zip for .NET を使用してフォルダーを zip に追加する方法 – FileInfo でファイルを圧縮](/zip/net/file-compression/compress-files-fileinfo/)
+- [複数ファイルを zip する c# – Aspose.Zip for .NET で簡単圧縮](/zip/net/file-compression/compress-multiple-files/)
 - [Aspose.Zip for .NET で zip をフォルダーに抽出する方法](/zip/net/file-decompression/decompress-compressed-folder-directory/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

@@ -1,30 +1,33 @@
 ---
-date: 2026-08-02
-description: Jak zipovat složku v .NET pomocí Aspose.Zip – naučte se compress adresář
-  do zipu a extract zip do adresáře pomocí krok‑za‑krokem kódu a osvědčených postupů.
+date: 2026-12-14
+description: Jak zkomprimovat složku v .NET pomocí Aspose.Zip – naučte se komprimovat
+  adresář do zipu a rozbalit zip do adresáře pomocí krok‑za‑krokem kódu a osvědčených
+  postupů.
+images:
+- /net/directory-and-folder-compression/decompress-folder/og-image.png
 keywords:
 - compress directory to zip
 - zip folder programmatically
 - extract zip to directory
 - extract zip archive .net
 - how to zip folder
-lastmod: 2026-08-02
-linktitle: Decompressing složky
-og_description: Jak zipovat složku v .NET pomocí Aspose.Zip. Tento průvodce vám ukáže,
-  jak compress adresář do zipu a extract zip do adresáře efektivně.
-og_image_alt: Guide showing how to zip folder and unzip archive with Aspose.Zip in
-  .NET
-og_title: Jak zipovat složku – komprimovat adresář pomocí Aspose.Zip pro .NET
+lastmod: 2026-12-14
+linktitle: Rozbalování složky
+og_description: Naučte se, jak zkomprimovat složku v .NET pomocí Aspose.Zip. Tento
+  průvodce vám krok za krokem ukáže, jak komprimovat adresář do zip souboru a rozbalit
+  jej zpět do složky, s osvědčeným kódem a tipy na výkon.
+og_image_alt: Screenshot of Aspose.Zip .NET code compressing and extracting a folder
+og_title: Jak zkomprimovat složku – komprimovat a rozbalit pomocí Aspose.Zip
 schemas:
 - author: Aspose
-  dateModified: '2026-08-02'
+  dateModified: '2026-12-14'
   description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
     to zip and extract zip to directory with step‑by‑step code and best practices.
-  headline: How to Zip Folder – Compress Directory with Aspose.Zip for .NET
+  headline: How to zip folder – compress and extract with Aspose.Zip
   type: TechArticle
 - description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
     to zip and extract zip to directory with step‑by‑step code and best practices.
-  name: How to Zip Folder – Compress Directory with Aspose.Zip for .NET
+  name: How to zip folder – compress and extract with Aspose.Zip
   steps:
   - name: Zip folder programmatically
     text: 'The `CompressDirectory` class provides a static `Run` method that creates
@@ -61,7 +64,7 @@ tags:
 - Aspose.Zip
 - .NET compression
 - file archiving
-title: Jak zipovat složku – komprimovat adresář pomocí Aspose.Zip pro .NET
+title: Jak zkomprimovat složku – komprimovat adresář pomocí Aspose.Zip pro .NET
 url: /cs/net/directory-and-folder-compression/decompress-folder/
 weight: 11
 ---
@@ -70,44 +73,45 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Jak zkomprimovat složku – Komprimovat adresář pomocí Aspose.Zip pro .NET
+# Jak zkomprimovat složku – komprimovat adresář pomocí Aspose.Zip pro .NET
 
-Pokud hledáte jasné řešení **compress directory to zip** v .NET aplikaci, jste na správném místě. V tomto tutoriálu projdeme celý pracovní postup – nejprve **compress directory to zip**, poté vám ukážeme přesné kroky k **extract zip to directory** (tj. jak rozbalit složku). Na konci budete mít znovupoužitelný programový vzor pro operace zipování složek, který funguje napříč .NET Framework, .NET Core a .NET 5/6+.
+Pokud hledáte jasné řešení **compress directory to zip** v .NET aplikaci, jste na správném místě. V tomto tutoriálu projdeme celý postup – nejprve **compress directory to zip**, poté vám ukážeme přesné kroky k **extract zip to directory** (tj. jak rozbalit složku). Na konci budete mít znovupoužitelný programový vzor pro operace se zip složkami, který funguje napříč .NET Framework, .NET Core a .NET 5/6+.
 
 ## Rychlé odpovědi
 Metoda `Archive.ExtractToDirectory` extrahuje všechny položky ze zip archivu do určené složky.
 
-- **Co znamená “compress directory to zip”?** Znamená to převést obsah složky do jediného .zip souboru.  
-- **Jak mohu extract zip to directory?** Použijte metodu `Archive.ExtractToDirectory` podle ukázky v průvodci.  
-- **Jaké verze .NET jsou podporovány?** Všechny moderní verze .NET Framework, .NET Core a .NET 5/6+.  
-- **Je pro produkci vyžadována licence?** Ano, pro komerční použití je potřeba licence Aspose.Zip (ne‑zkušební).  
-- **Mohu to automatizovat v CI/CD pipelinech?** Rozhodně – stačí přidat stejný kód do vašich build skriptů.
+- **What does “compress directory to zip” mean?** To znamená převést obsah složky do jediného souboru .zip.  
+- **How do I extract zip to directory?** Použijte metodu `Archive.ExtractToDirectory` podle ukázky v průvodci.  
+- **Which .NET versions are supported?** Všechny moderní verze .NET Framework, .NET Core a .NET 5/6+.  
+- **Is a license required for production?** Ano, pro komerční použití mimo zkušební verzi je potřeba licence Aspose.Zip.  
+- **Can I automate this in CI/CD pipelines?** Rozhodně – stačí přidat stejný kód do vašich build skriptů.
 
 ## Co je “how to zip folder”?
-**How to zip folder** je proces, při kterém se vezme každý soubor a podsložka uvnitř adresáře a zabalí se do jediného komprimovaného .zip archivu. Tato operace snižuje velikost úložiště, urychluje přenosy po síti a vytváří přenosný balíček, který lze přesunout nebo verzovat jako jedinečnou entitu.
+**How to zip folder** je proces, při kterém se všechny soubory a podsložky uvnitř adresáře sbalí do jediného komprimovaného .zip archivu. Tento krok snižuje velikost úložiště, urychluje přenosy po síti a vytváří přenosný balíček, který lze přesouvat nebo verzovat jako jedinečnou entitu.
 
-## Proč používat Aspose.Zip pro .NET?
-Aspose.Zip poskytuje **pure‑managed** API, které nevyžaduje žádné nativní DLL, podporuje **50+** vstupních a výstupních formátů a dokáže zpracovat archivy větší než 2 GB, aniž by načítalo celý soubor do paměti. Nabízí také vestavěnou ochranu heslem, práci s Unicode názvy souborů a streamování, které udržuje využití paměti pod 10 MB i u archivů o velikosti několika gigabajtů, což jej činí ideálním pro scénáře s vysokým zatížením na serveru.
+## Proč použít Aspose.Zip pro .NET?
+Aspose.Zip poskytuje **pure‑managed** API, které nevyžaduje žádné nativní DLL, podporuje **50+** vstupních a výstupních formátů a dokáže zpracovat archivy větší než 2 GB, aniž by načítal celý soubor do paměti. Nabízí také vestavěnou ochranu heslem, práci s Unicode názvy souborů a streamování, které udržuje využití paměti pod 10 MB i u archivů o velikosti několika gigabajtů, což je ideální pro scénáře s vysokým zatížením na serveru.
 
 ## Požadavky
-- **Aspose.Zip for .NET** knihovna nainstalována (stáhněte ji [zde](https://releases.aspose.com/zip/net/)).  
+- **Aspose.Zip for .NET** knihovna nainstalována (stáhněte si knihovnu Aspose.Zip .NET [zde](https://releases.aspose.com/zip/net/)).  
 - Složka na disku, kterou chcete archivovat – nastavte její cestu v proměnné `dataDir`.  
-- Vývojové prostředí .NET (Visual Studio, VS Code nebo jakékoli IDE dle preference).
+- Vývojové prostředí .NET (Visual Studio, VS Code nebo jakékoli IDE dle vašeho výběru).
 
 ## Importovat jmenné prostory
-Nejprve přiveďte požadované jmenné prostory do rozsahu:
+First, bring the required namespaces into scope:
 
 ```csharp
 using Aspose.Zip;
 using System.IO;
 ```
 
-## compress directory to zip – Průvodce krok za krokem
+## Komprimovat adresář do zip – krok‑za‑krokem průvodce
 
-### Krok 1: Zip folder programmatically
-Třída `CompressDirectory` poskytuje statickou metodu `Run`, která vytvoří zip archiv ze složky.
+### Krok 1: Programově zkomprimovat složku
+`CompressDirectory` je pomocná třída, která vytváří zip archiv z cesty ke složce.  
+Třída `CompressDirectory` poskytuje statickou metodu `Run`, která vytváří zip archiv ze složky.
 
-Vytvoříme zip soubor z adresáře, který později plánujete rozbalit. Pomocná metoda `CompressDirectory.Run()` provede těžkou práci.
+Vytvoříme zip soubor z adresáře, který později budete chtít rozbalit. Pomocná metoda `CompressDirectory.Run()` provede veškerou těžkou práci.
 
 ```csharp
 string dataDir = "Your Document Directory";
@@ -116,7 +120,7 @@ CompressDirectory.Run();
 
 > **Pro tip:** Vzorek `CompressDirectory` zabalí každý soubor v `dataDir` do `CompressDirectory_out.zip`. Klidně přejmenujte výstupní soubor podle svých pojmenovacích konvencí.
 
-### Krok 2: extract zip to directory – Jak rozbalit složku v .NET
+### Krok 2: Extrahovat zip do adresáře – jak rozbalit složku v .NET
 
 #### Krok 2.1: Otevřít zip soubor
 Otevřete vygenerovaný archiv pomocí `FileStream`. Tím připravíte soubor ke čtení.
@@ -126,15 +130,15 @@ using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", Fil
 {
 ```
 
-#### Krok 2.2: Vytvořit instanci Archive
-Vytvořte objekt `Archive`, který představuje zip kontejner.
+#### Krok 2.2: Vytvořit instanci archivu
+Vytvořte instanci objektu `Archive`, který představuje zip kontejner.
 
 ```csharp
     using (var archive = new Archive(zipFile))
     {
 ```
 
-#### Krok 2.3: extract zip archive .net
+#### Krok 2.3: Extrahovat zip archiv v .NET
 Nakonec extrahujte obsah do nové složky. Toto je krok **extract zip to directory**.
 
 ```csharp
@@ -144,20 +148,22 @@ Nakonec extrahujte obsah do nové složky. Toto je krok **extract zip to directo
 ```
 
 ## Proč je to důležité
-- **Konzistence:** Použití stejné knihovny pro kompresi i extrakci zaručuje kompatibilní formáty archivů.  
-- **Výkon:** Aspose.Zip efektivně streamuje data, takže i multi‑gigabajtové archivy jsou zpracovány s nízkou zátěží paměti.  
-- **Bezpečnost:** Vestavěná podpora ochrany heslem znamená, že můžete zip archiv zabezpečit bez dalšího kódu.
+Komprimování a rozbalování složek pomocí stejné knihovny zajišťuje, že formát archivu zůstává konzistentní napříč operacemi. Použití Aspose.Zip vám poskytuje jednotné, dobře otestované API pro obě strany pracovního postupu, což zjednodušuje údržbu a snižuje riziko nekompatibility.
+
+- **Consistency:** Použití stejné knihovny pro komprimování i rozbalování zaručuje kompatibilní formáty archivů.  
+- **Performance:** Aspose.Zip efektivně streamuje data, takže i multi‑gigabajtové archivy jsou zpracovány s nízkou paměťovou zátěží.  
+- **Security:** Vestavěná podpora ochrany heslem vám umožní zabezpečit zip archiv bez dalšího kódu.
 
 ## Běžné případy použití
-- **Automatizované zálohy** – zipovat složku s logy každou noc a uložit ji do cloudového úložiště.  
-- **Distribuční balíčky** – sloučit statické webové assety před nasazením na server.  
-- **Výměna dat** – poslat kolekci souborů mezi službami jako jeden archiv.
+- **Automated backups** – každou noc zkomprimujte složku s logy a uložte ji do cloudového úložiště.  
+- **Deployment packages** – sbalte statické webové soubory před nasazením na server.  
+- **Data exchange** – odešlete kolekci souborů mezi službami jako jediný archiv.
 
 ## Běžné problémy a řešení
 | Příznak | Pravděpodobná příčina | Oprava |
 |---------|-----------------------|--------|
-| `UnauthorizedAccessException` při extrakci | Cílová složka je pouze pro čtení nebo je používána | Ujistěte se, že cílová cesta je zapisovatelná a není uzamčena |
-| Prázdná výstupní složka po extrakci | Špatná cesta ke zdrojovému zip souboru | Zkontrolujte, že `dataDir + "CompressDirectory_out.zip"` ukazuje na správný soubor |
+| `UnauthorizedAccessException` při extrahování | Cílová složka je jen pro čtení nebo je používána | Zajistěte, aby cílová cesta byla zapisovatelná a nebyla uzamčena |
+| Prázdná výstupní složka po extrahování | Špatná cesta ke zdrojovému zip souboru | Ověřte, že `dataDir + "CompressDirectory_out.zip"` ukazuje na správný soubor |
 | Velké soubory způsobují OutOfMemoryException | Použití výchozí velikosti bufferu u velmi velkých archivů | Použijte `ArchiveOptions` ke zvýšení velikosti bufferu nebo streamujte soubory po částech |
 
 ## Často kladené otázky
@@ -168,30 +174,30 @@ A: Ano, Aspose.Zip podporuje všechny typy souborů – textové, binární, obr
 **Q: Je Aspose.Zip vhodný pro rozsáhlé aplikace?**  
 A: Rozhodně. Zpracovává multi‑gigabajtové archivy s využitím méně než 10 MB RAM a může komprimovat rychlostí přes 150 MB/s na typickém serverovém procesoru.
 
-**Q: Kde najdu podrobnou dokumentaci k Aspose.Zip pro .NET?**  
-A: Prozkoumejte podrobné dokumenty [zde](https://reference.aspose.com/zip/net/).
+**Q: Kde najdu komplexní dokumentaci k Aspose.Zip pro .NET?**  
+A: Prozkoumejte podrobnou dokumentaci Aspose.Zip .NET [zde](https://reference.aspose.com/zip/net/).
 
 **Q: Můžu si Aspose.Zip vyzkoušet před zakoupením?**  
 A: Ano, k dispozici je bezplatná zkušební verze na [stahovací stránce Aspose.Zip](https://releases.aspose.com/).
 
 **Q: Jak mohu získat podporu pro Aspose.Zip pro .NET?**  
-A: Navštivte [forum Aspose.Zip](https://forum.aspose.com/c/zip/37) pro komunitní pomoc a oficiální podporu.
+A: Navštivte [forum Aspose.Zip](https://forum.aspose.com/c/zip/37) pro komunitní pomoc a oficiální asistenci.
 
 ---
 
-**Poslední aktualizace:** 2026-08-02  
-**Testováno s:** Aspose.Zip 24.11 pro .NET  
+**Poslední aktualizace:** 2026-12-14  
+**Testováno s:** Aspose.Zip 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Související tutoriály
 
-- [Jak přidat složku do zipu pomocí Aspose.Zip pro .NET – Komprimovat soubory pomocí FileInfo](/zip/net/file-compression/compress-files-fileinfo/)
+- [Jak přidat složku do zip pomocí Aspose.Zip pro .NET – Komprimovat soubory pomocí FileInfo](/zip/net/file-compression/compress-files-fileinfo/)
 - [zip více souborů c# – Snadná komprese s Aspose.Zip pro .NET](/zip/net/file-compression/compress-multiple-files/)
 - [Jak extrahovat zip do složky s Aspose.Zip pro .NET](/zip/net/file-decompression/decompress-compressed-folder-directory/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}

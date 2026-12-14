@@ -1,32 +1,33 @@
 ---
-date: 2026-08-02
-description: .NET'te Aspose.Zip kullanarak klasörü zipleme – adım adım kod ve en iyi
-  uygulamalarla bir dizini zip dosyasına sıkıştırmayı ve zip dosyasını dizine çıkarmayı
+date: 2026-12-14
+description: Aspose.Zip kullanarak .NET'te klasörü zipleme – dizini zip dosyasına
+  sıkıştırmayı ve zip dosyasını dizine çıkarmayı adım adım kod ve en iyi uygulamalarla
   öğrenin.
+images:
+- /net/directory-and-folder-compression/decompress-folder/og-image.png
 keywords:
 - compress directory to zip
 - zip folder programmatically
 - extract zip to directory
 - extract zip archive .net
 - how to zip folder
-lastmod: 2026-08-02
-linktitle: Klasör Açma
-og_description: .NET'te Aspose.Zip kullanarak klasörü zipleme. Bu kılavuz, bir dizini
-  zip dosyasına sıkıştırmayı ve zip dosyasını dizine verimli bir şekilde çıkarmayı
-  gösterir.
-og_image_alt: Guide showing how to zip folder and unzip archive with Aspose.Zip in
-  .NET
-og_title: Klasörü Zipleme – Aspose.Zip ile .NET'te Dizin Sıkıştırma
+lastmod: 2026-12-14
+linktitle: Klasör Çıkarma
+og_description: Aspose.Zip kullanarak .NET'te klasörü ziplemeyi öğrenin. Bu rehber,
+  bir dizini zip dosyasına sıkıştırmayı ve klasöre geri çıkarmayı adım adım gösterir,
+  en iyi uygulama kodu ve performans ipuçlarıyla.
+og_image_alt: Screenshot of Aspose.Zip .NET code compressing and extracting a folder
+og_title: Klasörü ziplemek – Aspose.Zip ile sıkıştırma ve çıkarma
 schemas:
 - author: Aspose
-  dateModified: '2026-08-02'
+  dateModified: '2026-12-14'
   description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
     to zip and extract zip to directory with step‑by‑step code and best practices.
-  headline: How to Zip Folder – Compress Directory with Aspose.Zip for .NET
+  headline: How to zip folder – compress and extract with Aspose.Zip
   type: TechArticle
 - description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
     to zip and extract zip to directory with step‑by‑step code and best practices.
-  name: How to Zip Folder – Compress Directory with Aspose.Zip for .NET
+  name: How to zip folder – compress and extract with Aspose.Zip
   steps:
   - name: Zip folder programmatically
     text: 'The `CompressDirectory` class provides a static `Run` method that creates
@@ -63,7 +64,7 @@ tags:
 - Aspose.Zip
 - .NET compression
 - file archiving
-title: Klasörü Zipleme – Aspose.Zip ile .NET'te Dizin Sıkıştırma
+title: Klasörü Ziplemek – Aspose.Zip ile .NET için Dizin Sıkıştırma
 url: /tr/net/directory-and-folder-compression/decompress-folder/
 weight: 11
 ---
@@ -72,71 +73,72 @@ weight: 11
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Klasörü Zipleme – Aspose.Zip for .NET ile Dizin Sıkıştırma
+# Klasörü zip'lemek – Aspose.Zip for .NET ile dizini sıkıştırma
 
-Eğer .NET uygulamasında net bir **compress directory to zip** çözümü arıyorsanız, doğru yere geldiniz. Bu öğreticide tüm iş akışını adım adım inceleyeceğiz—önce **compress directory to zip** yapacağız, ardından **extract zip to directory** (diğer adıyla klasörü açma) adımlarını göstereceğiz. Sonunda .NET Framework, .NET Core ve .NET 5/6+ üzerinde çalışan yeniden kullanılabilir bir zip klasör işlemi modeli elde edeceksiniz.
+Bir .NET uygulamasında net bir **compress directory to zip** çözümü arıyorsanız, doğru yere geldiniz. Bu öğreticide tüm iş akışını adım adım göstereceğiz—önce **compress directory to zip** yapacağız, ardından **extract zip to directory** (diğer adıyla klasörü unzipleme) adımlarını göstereceğiz. Sonunda .NET Framework, .NET Core ve .NET 5/6+ üzerinde çalışan, zip klasör işlemleri için yeniden kullanılabilir bir programatik deseniniz olacak.
 
-## Hızlı Yanıtlar
-`Archive.ExtractToDirectory` yöntemi, bir zip arşivindeki tüm girdileri belirtilen bir klasöre çıkarır.
+## Hızlı cevaplar
+`Archive.ExtractToDirectory` yöntemi bir zip arşivindeki tüm girdileri belirtilen bir klasöre çıkarır.
 
-- **“compress directory to zip” ne anlama geliyor?** Bir klasörün içeriğini tek bir .zip dosyasına dönüştürmek anlamına gelir.  
+- **“compress directory to zip” ne anlama geliyor?** Bu, bir klasörün içeriğini tek bir .zip dosyasına dönüştürmek anlamına gelir.  
 - **zip'i klasöre nasıl çıkarırım?** Kılavuzda gösterildiği gibi `Archive.ExtractToDirectory` yöntemini kullanın.  
 - **Hangi .NET sürümleri destekleniyor?** Tüm modern .NET Framework, .NET Core ve .NET 5/6+ sürümleri.  
-- **Üretim için lisans gerekiyor mu?** Evet, deneme dışı kullanım için ticari bir Aspose.Zip lisansı gereklidir.  
-- **Bunu CI/CD boru hatlarında otomatikleştirebilir miyim?** Kesinlikle—aynı kodu derleme betiklerinize ekleyin.
+- **Üretim için lisans gerekli mi?** Evet, deneme dışı kullanım için ticari bir Aspose.Zip lisansı gereklidir.  
+- **Bunu CI/CD boru hatlarında otomatikleştirebilir miyim?** Kesinlikle—aynı kodu derleme betiklerinize eklemeniz yeterli.
 
-## “how to zip folder” nedir?
-**How to zip folder** bir dizin içindeki tüm dosya ve alt‑klasörleri alıp tek bir sıkıştırılmış .zip arşivine paketleme işlemidir. Bu işlem depolama alanını azaltır, ağ transferlerini hızlandırır ve tek bir varlık olarak taşınabilir bir paket oluşturur; bu paket sürüm kontrolüne de alınabilir.
+## “klasörü zip'leme” nedir?
+**How to zip folder**, bir dizin içindeki tüm dosya ve alt‑klasörleri alıp tek bir sıkıştırılmış .zip arşivine paketleme işlemidir. Bu işlem depolama alanını azaltır, ağ transferlerini hızlandırır ve tek bir varlık olarak taşınabilir bir paket oluşturur; bu paket taşınabilir ya da sürüm kontrolü yapılabilir.
 
 ## Neden Aspose.Zip for .NET kullanmalı?
-Aspose.Zip, **pure‑managed** bir API sunar; yerel DLL gerektirmez, **50+** giriş ve çıkış formatını destekler ve tüm dosyayı belleğe yüklemeden 2 GB’dan büyük arşivleri işleyebilir. Ayrıca yerleşik şifre koruması, Unicode dosya adı desteği ve akış (streaming) özelliği sayesinde çok‑gigabaytlık arşivlerde bile bellek kullanımı 10 MB’nin altında kalır; bu da yüksek verimli sunucu‑tarafı senaryolar için idealdir.
+Aspose.Zip, yerel DLL gerektirmeyen **pure‑managed** bir API sunar, **50+** giriş ve çıkış formatını destekler ve tüm dosyayı belleğe yüklemeden 2 GB'den büyük arşivleri işleyebilir. Ayrıca yerleşik şifre koruması, Unicode dosya adı işleme ve çok‑gigabaytlık arşivlerde bile bellek kullanımını 10 MB'nin altında tutan akış (streaming) sağlar; bu da yüksek verimli sunucu‑tarafı senaryolar için idealdir.
 
 ## Önkoşullar
-- **Aspose.Zip for .NET** kütüphanesi yüklü (indirmek için [burada](https://releases.aspose.com/zip/net/)).  
-- Arşivlemek istediğiniz bir klasör – yolunu `dataDir` değişkenine ayarlayın.  
-- .NET geliştirme ortamı (Visual Studio, VS Code veya tercih ettiğiniz herhangi bir IDE).  
+- **Aspose.Zip for .NET** kütüphanesi kurulu (Aspose.Zip .NET kütüphanesini [buradan](https://releases.aspose.com/zip/net/) indirin).  
+- Arşivlemek istediğiniz bir klasör – yolunu `dataDir` değişkeninde ayarlayın.  
+- .NET geliştirme ortamı (Visual Studio, VS Code veya tercih ettiğiniz herhangi bir IDE).
 
-## Ad Alanlarını İçe Aktarma
-İlk olarak, gerekli ad alanlarını kapsam içine alın:
+## Ad alanlarını içe aktar
+İlk olarak, gerekli ad alanlarını kapsam içine getirin:
 
 ```csharp
 using Aspose.Zip;
 using System.IO;
 ```
 
-## compress directory to zip – Adım adım kılavuz
+## Dizini zip'leyerek sıkıştırma – adım adım rehber
 
-### Adım 1: Klasörü programlı olarak ziple
-`CompressDirectory` sınıfı, bir klasörden zip arşivi oluşturan statik bir `Run` metoduna sahiptir.
+### Adım 1: Klasörü programlı olarak zip'le
+`CompressDirectory`, bir klasör yolundan zip arşivi oluşturan yardımcı bir sınıftır.  
+`CompressDirectory` sınıfı, bir klasörden zip arşivi oluşturan statik bir `Run` yöntemi sağlar.  
 
-Daha sonra açacağınız dizinden bir zip dosyası oluşturacağız. `CompressDirectory.Run()` yardımcı metodu bu işi yapar.
+Daha sonra açmayı planladığınız dizinden bir zip dosyası oluşturacağız. `CompressDirectory.Run()` yardımcı sınıfı işi halleder.
 
 ```csharp
 string dataDir = "Your Document Directory";
 CompressDirectory.Run();
 ```
 
-> **İpucu:** `CompressDirectory` örneği, `dataDir` içindeki tüm dosyaları `CompressDirectory_out.zip` dosyasına paketler. Çıktı dosyasını isimlendirme standartlarınıza göre yeniden adlandırabilirsiniz.
+> **Pro tip:** `CompressDirectory` örneği, `dataDir` içindeki tüm dosyaları `CompressDirectory_out.zip` içine paketler. Çıktı dosyasını adlandırma kurallarınıza göre yeniden adlandırabilirsiniz.
 
-### Adım 2: extract zip to directory – .NET’te klasörü nasıl açarım
+### Adım 2: Zip'i klasöre çıkar – .NET'te klasörü nasıl unzip'leriz
 
-#### Adım 2.1: Zip Dosyasını Aç
-Oluşturulan arşivi bir `FileStream` ile açın. Bu, dosyanın okunmaya hazırlanmasını sağlar.
+#### Adım 2.1: Zip dosyasını aç
+Oluşturulan arşivi bir `FileStream` ile açın. Bu, dosyayı okuma için hazırlar.
 
 ```csharp
 using (FileStream zipFile = File.Open(dataDir + "CompressDirectory_out.zip", FileMode.Open))
 {
 ```
 
-#### Adım 2.2: Archive Örneği Oluştur
-Zip konteynerini temsil eden `Archive` nesnesini örnekleyin.
+#### Adım 2.2: Arşiv örneği oluştur
+`Archive` nesnesini örnekleyin; bu nesne zip konteynerini temsil eder.
 
 ```csharp
     using (var archive = new Archive(zipFile))
     {
 ```
 
-#### Adım 2.3: extract zip archive .net
+#### Adım 2.3: Zip arşivini .NET'te çıkar
 Son olarak, içeriği yeni bir klasöre çıkarın. Bu, **extract zip to directory** adımıdır.
 
 ```csharp
@@ -145,55 +147,59 @@ Son olarak, içeriği yeni bir klasöre çıkarın. Bu, **extract zip to directo
 }
 ```
 
-## Neden Önemli
-- **Tutarlılık:** Hem sıkıştırma hem de çıkarma için aynı kütüphaneyi kullanmak, uyumlu arşiv formatları garantiler.  
-- **Performans:** Aspose.Zip verileri verimli bir şekilde akıtarak, çok‑gigabaytlık arşivleri düşük bellek yüküyle işler.  
-- **Güvenlik:** Yerleşik şifre koruması, ek kod yazmadan zip arşivinizi güvence altına almanızı sağlar.
+## Bunun önemi nedir
+İ aynı kütüphane ile klasörleri sıkıştırmak ve çıkarmak, arşiv formatının işlemler arasında tutarlı kalmasını garanti eder. Aspose.Zip kullanmak, iş akışının her iki tarafı için tek, iyi test edilmiş bir API yüzeyi sağlar; bu da bakımı basitleştirir ve uyumsuzluk olasılığını azaltır.
 
-## Yaygın Kullanım Senaryoları
-- **Otomatik yedeklemeler** – günlük log klasörünü zipleyip bulut depolamaya gönderin.  
-- **Dağıtım paketleri** – sunucuya yayınlamadan önce statik web varlıklarını paketleyin.  
-- **Veri alışverişi** – bir hizmetler arası dosya koleksiyonunu tek bir arşiv olarak gönderin.
+- **Tutarlılık:** Aynı kütüphaneyi sıkıştırma ve çıkarma için kullanmak, uyumlu arşiv formatlarını garanti eder.  
+- **Performans:** Aspose.Zip verileri verimli bir şekilde akıtır, böylece çok‑gigabaytlık arşivler bile düşük bellek yüküyle işlenir.  
+- **Güvenlik:** Yerleşik şifre koruması desteği, zip arşivini ekstra kod olmadan güvence altına almanızı sağlar.
 
-## Yaygın Sorunlar & Çözümler
-| Belirti | Muhtemel Neden | Çözüm |
-|---------|----------------|-------|
-| `UnauthorizedAccessException` çıkarma sırasında | Hedef klasör salt‑okunur veya kullanımda | Hedef yolun yazılabilir ve kilitli olmadığından emin olun |
-| Çıkarma sonrası boş çıktı klasörü | Yanlış kaynak zip yolu | `dataDir + "CompressDirectory_out.zip"` doğru dosyayı işaret ettiğinden emin olun |
-| Büyük dosyalar OutOfMemoryException oluşturuyor | Çok büyük arşivlerde varsayılan tampon boyutu kullanılması | `ArchiveOptions` ile tampon boyutunu artırın veya dosyaları parça parça akıtın |
+## Yaygın kullanım senaryoları
+- **Otomatik yedeklemeler** – günlük olarak bir günlük klasörünü zip'leyin ve bulut depolamada saklayın.  
+- **Dağıtım paketleri** – bir sunucuya yayınlamadan önce statik web varlıklarını paketleyin.  
+- **Veri alışverişi** – hizmetler arasında bir dosya koleksiyonunu tek bir arşiv olarak gönderin.
 
-## Sıkça Sorulan Sorular
+## Yaygın sorunlar ve çözümler
+| Semptom | Muhtemel neden | Çözüm |
+|---------|----------------|------|
+| `UnauthorizedAccessException` çıkarma sırasında | Hedef klasör salt okunur veya kullanımda | Hedef yolun yazılabilir ve kilitli olmadığından emin olun |
+| Çıkarma sonrası boş çıktı klasörü | Yanlış kaynak zip yolu | `dataDir + "CompressDirectory_out.zip"` doğru dosyaya işaret ettiğini iki kez kontrol edin |
+| Büyük dosyalar OutOfMemoryException hatasına neden olur | Çok büyük arşivlerde varsayılan tampon boyutu kullanılması | Tampon boyutunu artırmak için `ArchiveOptions` kullanın veya dosyaları parçalar halinde akıtın |
 
-**S: Aspose.Zip for .NET’i herhangi bir dosya türüyle kullanabilir miyim?**  
-C: Evet, Aspose.Zip tüm dosya türlerini destekler—metin, ikili, görseller, PDF’ler ve daha fazlası—çünkü dosyaları format kısıtlaması olmadan bayt akışı olarak işler.
+## Sıkça sorulan sorular
 
-**S: Aspose.Zip büyük ölçekli uygulamalar için uygun mu?**  
-C: Kesinlikle. Çok‑gigabaytlık arşivleri 10 MB’nin altında RAM kullanarak işler ve tipik bir sunucu CPU’sunda 150 MB/s’nin üzerinde sıkıştırma hızına ulaşabilir.
+**Q: Aspose.Zip for .NET'i herhangi bir dosya türüyle kullanabilir miyim?**  
+A: Evet, Aspose.Zip tüm dosya türlerini—metin, ikili, görüntüler, PDF'ler ve daha fazlasını—destekler; çünkü dosyaları format kısıtlaması olmadan bayt akışları olarak ele alır.
 
-**S: Aspose.Zip for .NET için kapsamlı belgeleri nereden bulabilirim?**  
-C: Ayrıntılı dokümantasyonu [burada](https://reference.aspose.com/zip/net/) inceleyin.
+**Q: Aspose.Zip büyük ölçekli uygulamalar için uygun mu?**  
+A: Kesinlikle. Çok‑gigabaytlık arşivleri 10 MB'den az RAM kullanarak işler ve tipik bir sunucu CPU'sunda 150 MB/s'yi aşan sıkıştırma hızlarına ulaşabilir.
 
-**S: Aspose.Zip’i satın almadan denemek mümkün mü?**  
-C: Evet, ücretsiz deneme sürümünü [Aspose.Zip indirme sayfasında](https://releases.aspose.com/) bulabilirsiniz.
+**Q: Aspose.Zip for .NET için kapsamlı belgeleri nerede bulabilirim?**  
+A: Ayrıntılı Aspose.Zip .NET belgelerini [burada](https://reference.aspose.com/zip/net/) inceleyin.
 
-**S: Aspose.Zip for .NET için destek nasıl alınır?**  
-C: Topluluk yardımı ve resmi destek için [Aspose.Zip forumunu](https://forum.aspose.com/c/zip/37) ziyaret edin.
+**Q: Aspose.Zip'i satın almadan deneyebilir miyim?**  
+A: Evet, ücretsiz deneme sürümü [Aspose.Zip indirme sayfasında](https://releases.aspose.com/) mevcuttur.
+
+**Q: Aspose.Zip for .NET için destek nasıl alabilirim?**  
+A: Topluluk yardımı ve resmi destek için [Aspose.Zip forumunu](https://forum.aspose.com/c/zip/37) ziyaret edin.
 
 ---
 
-**Son Güncelleme:** 2026-08-02  
+**Son Güncelleme:** 2026-12-14  
 **Test Edilen Versiyon:** Aspose.Zip 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
 
-## İlgili Öğreticiler
 
-- [Aspose.Zip for .NET Kullanarak Klasör Ekleme – FileInfo ile Dosyaları Sıkıştırma](/zip/net/file-compression/compress-files-fileinfo/)
-- [c# ile birden fazla dosyayı zipleme – Aspose.Zip for .NET ile Sorunsuz Sıkıştırma](/zip/net/file-compression/compress-multiple-files/)
+## İlgili öğreticiler
+
+- [Aspose.Zip for .NET ile Klasör Eklemek – FileInfo ile Dosyaları Sıkıştırma](/zip/net/file-compression/compress-files-fileinfo/)
+- [c# ile birden fazla dosyayı zip'leme – Aspose.Zip for .NET ile zahmetsiz sıkıştırma](/zip/net/file-compression/compress-multiple-files/)
 - [Aspose.Zip for .NET ile zip'i klasöre çıkarma](/zip/net/file-decompression/decompress-compressed-folder-directory/)
 
-
 {{< /blocks/products/pf/tutorial-page-section >}}
+
 {{< /blocks/products/pf/main-container >}}
 {{< /blocks/products/pf/main-wrap-class >}}
+
+{{< blocks/products/products-backtop-button >}}
