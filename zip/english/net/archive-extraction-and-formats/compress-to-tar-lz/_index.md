@@ -1,8 +1,6 @@
 ---
 date: 2026-12-14
-description: Learn how to add files to a tar archive and create a tar.lz file using
-  the Aspose.Zip for .NET API, covering single‑file and multi‑file scenarios with
-  clear examples.
+description: Learn how to add files to a tar archive and create a tar.lz file using a .NET compression library, covering single‑file and multi‑file scenarios with clear examples.
 images:
 - /net/archive-extraction-and-formats/compress-to-tar-lz/og-image.png
 keywords:
@@ -13,29 +11,18 @@ keywords:
 - how to create tar.lz
 - author: Aspose
   dateModified: '2026-12-14'
-  description: Learn how to add files to a tar archive and create tar.lz archives
-    efficiently using Aspose.Zip for .NET.
+  description: Learn how to add files to a tar archive and create tar.lz archives efficiently using a .NET compression library.
   headline: Add files to tar archive with Aspose.Zip for .NET
   type: TechArticle
-- description: Step‑by‑step guide to compress multiple files into a tar.lz archive
-    using Aspose.Zip for .NET.
+- description: Step‑by‑step guide to compress multiple files into a tar.lz archive using a .NET compression library.
   name: Add files to tar archive with Aspose.Zip for .NET
   steps:
   - name: Compress a single file
-    text: The first example shows the most basic scenario – adding one file to a TAR
-      archive and then saving it as a **tar.lz** file. The `TarArchive` class represents
-      a TAR container that can hold multiple files. **Explanation** - `new TarArchive()`
-      creates an empty TAR container. - `Crea
+    text: The first example shows the most basic scenario – adding one file to a TAR archive and then saving it as a **tar.lz** file. The `TarArchive` class represents a TAR container that can hold multiple files. **Explanation** - `new TarArchive()` creates an empty TAR container. - `Crea
   - name: Compress multiple files in one archive
-    text: Often you’ll need to bundle several files together. Just call `CreateEntry`
-      for each file before saving. This demonstrates **add files to tar lz** and effectively
-      **compress multiple files tar**. **Explanation** - The code follows the same
-      pattern as Step 1, but adds a second entry (`lcet10.txt`). -
+    text: Often you’ll need to bundle several files together. Just call `CreateEntry` for each file before saving. This demonstrates **add files to tar lz** and effectively **compress multiple files tar**. **Explanation** - The code follows the same pattern as Step 1, but adds a second entry (`lcet10.txt`). -
   - name: Specify your document directory
-    text: Replace the placeholder with the actual path where your source files live.
-      This path is used by the examples above. **Explanation** - Set `dataDir` to
-      a fully‑qualified folder path, e.g., `@"C:\MyFiles\"`. - Keeping the directory
-      in a variable makes the code reusable and easier to maintain.
+    text: Replace the placeholder with the actual path where your source files live. This path is used by the examples above. **Explanation** - Set `dataDir` to a fully‑qualified folder path, e.g., `@"C:\MyFiles\"`. - Keeping the directory in a variable makes the code reusable and easier to maintain.
   type: HowTo
 - questions:
   - answer: Aspose.Zip for .NET.
@@ -51,37 +38,24 @@ keywords:
   type: FAQPage
 lastmod: 2026-12-14
 linktitle: Compressing to TarLz
-og_description: Learn how to add files to a tar archive and generate a tar.lz archive
-  using Aspose.Zip for .NET. The guide shows single‑file and multi‑file examples,
-  prerequisites, and troubleshooting tips.
+og_description: Learn how to add files to a tar archive and generate a tar.lz archive using Aspose.Zip for .NET. The guide shows single‑file and multi‑file examples, prerequisites, and troubleshooting tips.
 og_image_alt: 'Aspose.Zip tutorial: creating tar.lz archives in .NET'
 og_title: Add files to tar archive with Aspose.Zip for .NET
 schemas:
 - author: Aspose
   dateModified: '2026-12-14'
-  description: Learn how to add files to a tar archive and create a tar.lz file using
-    the Aspose.Zip for .NET API, covering single‑file and multi‑file scenarios with
-    clear examples.
+  description: Learn how to add files to a tar archive and create a tar.lz file using a .NET compression library, covering single‑file and multi‑file scenarios with clear examples.
   headline: Add files to tar archive with Aspose.Zip for .NET
   type: TechArticle
-- description: Learn how to add files to a tar archive and create a tar.lz file using
-    the Aspose.Zip for .NET API, covering single‑file and multi‑file scenarios with
-    clear examples.
+- description: Learn how to add files to a tar archive and create a tar.lz file using a .NET compression library, covering single‑file and multi‑file scenarios with clear examples.
   name: Add files to tar archive with Aspose.Zip for .NET
   steps:
   - name: compress a single file
-    text: The `TarArchive` class is Aspose.Zip's top‑level object that represents
-      a single TAR file in memory. **Explanation** - `new TarArchive()` creates an
-      empty TAR container. - `CreateEntry` adds the file `alice29.txt` from your `dataDir`.
-      - `SaveLzipped` writes the archive to disk and applies LZ compres
+    text: The `TarArchive` class is Aspose.Zip's top‑level object that represents a single TAR file in memory. **Explanation** - `new TarArchive()` creates an empty TAR container. - `CreateEntry` adds the file `alice29.txt` from your `dataDir`. - `SaveLzipped` writes the archive to disk and applies LZ compres
   - name: compress multiple files in one archive
-    text: '`CreateEntry` adds a new file entry to the archive. You can call it repeatedly
-      to bundle as many files as needed. **Explanation** - The code follows the same
-      pattern as Step 1, but adds a second entry (`lcet10.txt`). - You can repeat
-      `CreateEntry` as many times as required; the library automatically'
+    text: '`CreateEntry` adds a new file entry to the archive. You can call it repeatedly to bundle as many files as needed. **Explanation** - The code follows the same pattern as Step 1, but adds a second entry (`lcet10.txt`). - You can repeat `CreateEntry` as many times as required; the library automatically'
   - name: specify your document directory
-    text: Set `dataDir` to a fully‑qualified folder path, e.g., `@"C:\MyFiles\"`.
-      Keeping the directory in a variable makes the code reusable and easier to maintain.
+    text: Set `dataDir` to a fully‑qualified folder path, e.g., `@"C:\MyFiles\"`. Keeping the directory in a variable makes the code reusable and easier to maintain.
   type: HowTo
 - questions:
   - answer: Aspose.Zip for .NET.

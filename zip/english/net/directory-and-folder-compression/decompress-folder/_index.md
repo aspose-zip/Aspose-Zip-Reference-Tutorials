@@ -1,7 +1,6 @@
 ---
 date: 2026-12-14
-description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
-  to zip and extract zip to directory with step‑by‑step code and best practices.
+description: How to zip a folder in .NET – learn to compress a directory to a zip file and extract it back with step‑by‑step code and best practices.
 images:
 - /net/directory-and-folder-compression/decompress-folder/og-image.png
 keywords:
@@ -12,35 +11,26 @@ keywords:
 - how to zip folder
 lastmod: 2026-12-14
 linktitle: Decompressing a Folder
-og_description: Learn how to zip folder in .NET using Aspose.Zip. This guide shows
-  you step‑by‑step how to compress a directory to a zip file and extract it back to
-  a folder, with best‑practice code and performance tips.
+og_description: Learn how to zip a folder in .NET. This guide shows you step‑by‑step how to compress a directory to a zip file and extract it back to a folder, with best‑practice code and performance tips.
 og_image_alt: Screenshot of Aspose.Zip .NET code compressing and extracting a folder
 og_title: How to zip folder – compress and extract with Aspose.Zip
 schemas:
 - author: Aspose
   dateModified: '2026-12-14'
-  description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
-    to zip and extract zip to directory with step‑by‑step code and best practices.
+  description: How to zip a folder in .NET – learn to compress a directory to a zip file and extract it back with step‑by‑step code and best practices.
   headline: How to zip folder – compress and extract with Aspose.Zip
   type: TechArticle
-- description: How to zip folder in .NET using Aspose.Zip – learn to compress directory
-    to zip and extract zip to directory with step‑by‑step code and best practices.
+- description: How to zip a folder in .NET – learn to compress a directory to a zip file and extract it back with step‑by‑step code and best practices.
   name: How to zip folder – compress and extract with Aspose.Zip
   steps:
   - name: Zip folder programmatically
-    text: 'The `CompressDirectory` class provides a static `Run` method that creates
-      a zip archive from a folder. We’ll create a zip file from the directory you
-      plan to decompress later. The `CompressDirectory.Run()` helper does the heavy
-      lifting. > **Pro tip:** The `CompressDirectory` sample packs every file '
+    text: 'The `CompressDirectory` class provides a static `Run` method that creates a zip archive from a folder. We’ll create a zip file from the directory you plan to decompress later. The `CompressDirectory.Run()` helper does the heavy lifting. > **Pro tip:** The `CompressDirectory` sample packs every file '
   - name: extract zip to directory – How to unzip folder in .NET
-    text: '#### Step 2.1: Open the Zip File Open the generated archive with a `FileStream`.
-      This prepares the file for reading.'
+    text: '#### Step 2.1: Open the Zip File Open the generated archive with a `FileStream`. This prepares the file for reading.'
   - name: '2: Create Archive Instance'
     text: Instantiate the `Archive` object, which represents the zip container.
   - name: '3: extract zip archive .net'
-    text: Finally, extract the contents to a new folder. This is the **extract zip
-      to directory** step.
+    text: Finally, extract the contents to a new folder. This is the **extract zip to directory** step.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.Zip supports all file types—text, binary, images, PDFs, and
@@ -49,7 +39,7 @@ schemas:
   - answer: Absolutely. It processes multi‑gigabyte archives using less than 10 MB
       of RAM and can compress at speeds exceeding 150 MB/s on a typical server CPU.
     question: Is Aspose.Zip suitable for large‑scale applications?
-  - answer: Explore the detailed docs [here](https://reference.aspose.com/zip/net/).
+  - answer: Explore the detailed Aspose.Zip .NET documentation [Aspose.Zip .NET documentation](https://reference.aspose.com/zip/net/).
     question: Where can I find comprehensive documentation for Aspose.Zip for .NET?
   - answer: Yes, a free trial is available at the [Aspose.Zip download page](https://releases.aspose.com/).
     question: Can I try Aspose.Zip before purchasing?
@@ -92,7 +82,7 @@ The `Archive.ExtractToDirectory` method extracts all entries from a zip archive 
 Aspose.Zip provides a **pure‑managed** API that requires no native DLLs, supports **50+** input and output formats, and can handle archives larger than 2 GB without loading the entire file into memory. It also offers built‑in password protection, Unicode filename handling, and streaming that keeps memory usage under 10 MB even for multi‑gigabyte archives, making it ideal for high‑throughput server‑side scenarios.
 
 ## Prerequisites
-- **Aspose.Zip for .NET** library installed (download the Aspose.Zip .NET library [here](https://releases.aspose.com/zip/net/)).  
+- **Aspose.Zip for .NET** library installed ([download the Aspose.Zip .NET library](https://releases.aspose.com/zip/net/)).  
 - A folder on disk that you want to archive – set its path in the `dataDir` variable.  
 - .NET development environment (Visual Studio, VS Code, or any IDE you prefer).  
 
@@ -137,7 +127,7 @@ Instantiate the `Archive` object, which represents the zip container.
     {
 ```
 
-#### Step 2.3: Extract zip archive .NET
+#### Step 3: Extract zip archive .NET
 Finally, extract the contents to a new folder. This is the **extract zip to directory** step.
 
 ```csharp
@@ -174,7 +164,7 @@ A: Yes, Aspose.Zip supports all file types—text, binary, images, PDFs, and mor
 A: Absolutely. It processes multi‑gigabyte archives using less than 10 MB of RAM and can compress at speeds exceeding 150 MB/s on a typical server CPU.
 
 **Q: Where can I find comprehensive documentation for Aspose.Zip for .NET?**  
-A: Explore the detailed Aspose.Zip .NET documentation [here](https://reference.aspose.com/zip/net/).
+A: Explore the detailed Aspose.Zip .NET documentation [Aspose.Zip .NET documentation](https://reference.aspose.com/zip/net/).
 
 **Q: Can I try Aspose.Zip before purchasing?**  
 A: Yes, a free trial is available at the [Aspose.Zip download page](https://releases.aspose.com/).
